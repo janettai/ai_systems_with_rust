@@ -1,0 +1,722 @@
+{
+ "title": "Five small flow diagrams: chaining (call A, gate, call B, call C); routing (classify, then one of handler A, handler B, or ask a human); parallelization (style, security and tests reviewed in parallel, combined in code); orchestrator-workers (plan, three workers, synthesize); evaluator-optimizer (generate, evaluate, accept or feed back for at most N rounds).",
+ "elements": [
+  {
+   "type": "text",
+   "id": "t",
+   "x": 20,
+   "y": 0,
+   "text": "Five composition patterns",
+   "fontSize": 24
+  },
+  {
+   "type": "text",
+   "id": "p1",
+   "x": 20,
+   "y": 50,
+   "text": "1. chaining",
+   "fontSize": 16
+  },
+  {
+   "type": "rectangle",
+   "id": "c1",
+   "x": 200,
+   "y": 44,
+   "width": 86,
+   "height": 34,
+   "backgroundColor": "#d0bfff",
+   "roundness": {
+    "type": 3
+   },
+   "label": {
+    "text": "call A",
+    "fontSize": 13
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "cg",
+   "x": 310,
+   "y": 44,
+   "width": 60,
+   "height": 34,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "gate",
+    "fontSize": 13
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "c2",
+   "x": 395,
+   "y": 44,
+   "width": 86,
+   "height": 34,
+   "backgroundColor": "#d0bfff",
+   "roundness": {
+    "type": 3
+   },
+   "label": {
+    "text": "call B",
+    "fontSize": 13
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "c3",
+   "x": 505,
+   "y": 44,
+   "width": 86,
+   "height": 34,
+   "backgroundColor": "#d0bfff",
+   "roundness": {
+    "type": 3
+   },
+   "label": {
+    "text": "call C",
+    "fontSize": 13
+   }
+  },
+  {
+   "type": "arrow",
+   "id": "c1a",
+   "x": 286,
+   "y": 61,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     24,
+     0
+    ]
+   ],
+   "endArrowhead": "arrow"
+  },
+  {
+   "type": "arrow",
+   "id": "cga",
+   "x": 370,
+   "y": 61,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     25,
+     0
+    ]
+   ],
+   "endArrowhead": "arrow"
+  },
+  {
+   "type": "arrow",
+   "id": "c2a",
+   "x": 481,
+   "y": 61,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     24,
+     0
+    ]
+   ],
+   "endArrowhead": "arrow"
+  },
+  {
+   "type": "text",
+   "id": "p2",
+   "x": 20,
+   "y": 120,
+   "text": "2. routing",
+   "fontSize": 16
+  },
+  {
+   "type": "rectangle",
+   "id": "r0",
+   "x": 200,
+   "y": 120,
+   "width": 86,
+   "height": 34,
+   "backgroundColor": "#d0bfff",
+   "roundness": {
+    "type": 3
+   },
+   "label": {
+    "text": "classify",
+    "fontSize": 13
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "r1",
+   "x": 360,
+   "y": 90,
+   "width": 86,
+   "height": 34,
+   "backgroundColor": "#e9ecef",
+   "label": {
+    "text": "handler A",
+    "fontSize": 13
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "r2",
+   "x": 360,
+   "y": 130,
+   "width": 86,
+   "height": 34,
+   "backgroundColor": "#e9ecef",
+   "label": {
+    "text": "handler B",
+    "fontSize": 13
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "r3",
+   "x": 360,
+   "y": 170,
+   "width": 86,
+   "height": 34,
+   "backgroundColor": "#e9ecef",
+   "label": {
+    "text": "ask a human",
+    "fontSize": 13
+   }
+  },
+  {
+   "type": "arrow",
+   "id": "ra1",
+   "x": 286,
+   "y": 137,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     74,
+     -30
+    ]
+   ],
+   "endArrowhead": "arrow"
+  },
+  {
+   "type": "arrow",
+   "id": "ra2",
+   "x": 286,
+   "y": 137,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     74,
+     10
+    ]
+   ],
+   "endArrowhead": "arrow"
+  },
+  {
+   "type": "arrow",
+   "id": "ra3",
+   "x": 286,
+   "y": 137,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     74,
+     50
+    ]
+   ],
+   "endArrowhead": "arrow"
+  },
+  {
+   "type": "text",
+   "id": "p3",
+   "x": 20,
+   "y": 240,
+   "text": "3. parallelization",
+   "fontSize": 16
+  },
+  {
+   "type": "rectangle",
+   "id": "q1",
+   "x": 200,
+   "y": 210,
+   "width": 86,
+   "height": 34,
+   "backgroundColor": "#d0bfff",
+   "roundness": {
+    "type": 3
+   },
+   "label": {
+    "text": "style",
+    "fontSize": 13
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "q2",
+   "x": 200,
+   "y": 250,
+   "width": 86,
+   "height": 34,
+   "backgroundColor": "#d0bfff",
+   "roundness": {
+    "type": 3
+   },
+   "label": {
+    "text": "security",
+    "fontSize": 13
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "q3",
+   "x": 200,
+   "y": 290,
+   "width": 86,
+   "height": 34,
+   "backgroundColor": "#d0bfff",
+   "roundness": {
+    "type": 3
+   },
+   "label": {
+    "text": "tests",
+    "fontSize": 13
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "qc",
+   "x": 360,
+   "y": 250,
+   "width": 86,
+   "height": 34,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "combine\n(code)",
+    "fontSize": 13
+   }
+  },
+  {
+   "type": "arrow",
+   "id": "qa1",
+   "x": 286,
+   "y": 227,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     74,
+     40
+    ]
+   ],
+   "endArrowhead": "arrow"
+  },
+  {
+   "type": "arrow",
+   "id": "qa2",
+   "x": 286,
+   "y": 267,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     74,
+     0
+    ]
+   ],
+   "endArrowhead": "arrow"
+  },
+  {
+   "type": "arrow",
+   "id": "qa3",
+   "x": 286,
+   "y": 307,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     74,
+     -40
+    ]
+   ],
+   "endArrowhead": "arrow"
+  },
+  {
+   "type": "text",
+   "id": "p4",
+   "x": 20,
+   "y": 370,
+   "text": "4. orchestrator-workers",
+   "fontSize": 16
+  },
+  {
+   "type": "rectangle",
+   "id": "o0",
+   "x": 200,
+   "y": 380,
+   "width": 86,
+   "height": 34,
+   "backgroundColor": "#d0bfff",
+   "roundness": {
+    "type": 3
+   },
+   "label": {
+    "text": "plan",
+    "fontSize": 13
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "o1",
+   "x": 330,
+   "y": 340,
+   "width": 86,
+   "height": 34,
+   "backgroundColor": "#d0bfff",
+   "roundness": {
+    "type": 3
+   },
+   "label": {
+    "text": "worker",
+    "fontSize": 13
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "o2",
+   "x": 330,
+   "y": 380,
+   "width": 86,
+   "height": 34,
+   "backgroundColor": "#d0bfff",
+   "roundness": {
+    "type": 3
+   },
+   "label": {
+    "text": "worker",
+    "fontSize": 13
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "o3",
+   "x": 330,
+   "y": 420,
+   "width": 86,
+   "height": 34,
+   "backgroundColor": "#d0bfff",
+   "roundness": {
+    "type": 3
+   },
+   "label": {
+    "text": "worker",
+    "fontSize": 13
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "o4",
+   "x": 470,
+   "y": 380,
+   "width": 86,
+   "height": 34,
+   "backgroundColor": "#d0bfff",
+   "roundness": {
+    "type": 3
+   },
+   "label": {
+    "text": "synthesize",
+    "fontSize": 13
+   }
+  },
+  {
+   "type": "arrow",
+   "id": "oa1",
+   "x": 286,
+   "y": 397,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     44,
+     -40
+    ]
+   ],
+   "endArrowhead": "arrow"
+  },
+  {
+   "type": "arrow",
+   "id": "oa2",
+   "x": 286,
+   "y": 397,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     44,
+     0
+    ]
+   ],
+   "endArrowhead": "arrow"
+  },
+  {
+   "type": "arrow",
+   "id": "oa3",
+   "x": 286,
+   "y": 397,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     44,
+     40
+    ]
+   ],
+   "endArrowhead": "arrow"
+  },
+  {
+   "type": "arrow",
+   "id": "ob1",
+   "x": 416,
+   "y": 357,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     54,
+     40
+    ]
+   ],
+   "endArrowhead": "arrow"
+  },
+  {
+   "type": "arrow",
+   "id": "ob2",
+   "x": 416,
+   "y": 397,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     54,
+     0
+    ]
+   ],
+   "endArrowhead": "arrow"
+  },
+  {
+   "type": "arrow",
+   "id": "ob3",
+   "x": 416,
+   "y": 437,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     54,
+     -40
+    ]
+   ],
+   "endArrowhead": "arrow"
+  },
+  {
+   "type": "text",
+   "id": "o5",
+   "x": 580,
+   "y": 386,
+   "text": "code validates the plan\nand runs the workers",
+   "fontSize": 13,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "text",
+   "id": "p5",
+   "x": 20,
+   "y": 490,
+   "text": "5. evaluator-optimizer",
+   "fontSize": 16
+  },
+  {
+   "type": "rectangle",
+   "id": "e1",
+   "x": 200,
+   "y": 490,
+   "width": 86,
+   "height": 34,
+   "backgroundColor": "#d0bfff",
+   "roundness": {
+    "type": 3
+   },
+   "label": {
+    "text": "generate",
+    "fontSize": 13
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "e2",
+   "x": 360,
+   "y": 490,
+   "width": 86,
+   "height": 34,
+   "backgroundColor": "#d0bfff",
+   "roundness": {
+    "type": 3
+   },
+   "label": {
+    "text": "evaluate",
+    "fontSize": 13
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "e3",
+   "x": 520,
+   "y": 490,
+   "width": 80,
+   "height": 34,
+   "backgroundColor": "#b2f2bb",
+   "label": {
+    "text": "accept",
+    "fontSize": 13
+   }
+  },
+  {
+   "type": "arrow",
+   "id": "ea1",
+   "x": 286,
+   "y": 507,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     74,
+     0
+    ]
+   ],
+   "endArrowhead": "arrow"
+  },
+  {
+   "type": "arrow",
+   "id": "ea2",
+   "x": 446,
+   "y": 507,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     74,
+     0
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "label": {
+    "text": "pass",
+    "fontSize": 12
+   }
+  },
+  {
+   "type": "arrow",
+   "id": "ea3",
+   "x": 403,
+   "y": 524,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     26
+    ],
+    [
+     -160,
+     26
+    ],
+    [
+     -160,
+     0
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "label": {
+    "text": "feedback (max N rounds)",
+    "fontSize": 12
+   }
+  }
+ ]
+}

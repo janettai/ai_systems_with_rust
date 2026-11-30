@@ -1,0 +1,175 @@
+{
+ "title": "Four kinds of state with increasing lifetimes: working context in the context window, until cleared; run notes in a per-run file, for the run; long-term memory in the repository's memory directory, until deleted; and the world (code, tests, git), the source of truth.",
+ "elements": [
+  {
+   "type": "text",
+   "id": "t",
+   "x": 20,
+   "y": 0,
+   "text": "Where an agent's state lives",
+   "fontSize": 24
+  },
+  {
+   "type": "rectangle",
+   "id": "r0",
+   "x": 20,
+   "y": 60,
+   "width": 180,
+   "height": 50,
+   "backgroundColor": "#ffd8a8",
+   "label": {
+    "text": "working context",
+    "fontSize": 15
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "b0",
+   "x": 220,
+   "y": 72,
+   "width": 330,
+   "height": 26,
+   "backgroundColor": "#ffd8a8",
+   "opacity": 60,
+   "label": {
+    "text": "",
+    "fontSize": 12
+   }
+  },
+  {
+   "type": "text",
+   "id": "c0",
+   "x": 230,
+   "y": 76,
+   "text": "context window  \u00b7  until cleared or compacted",
+   "fontSize": 13,
+   "strokeColor": "#343a40"
+  },
+  {
+   "type": "rectangle",
+   "id": "r1",
+   "x": 20,
+   "y": 130,
+   "width": 180,
+   "height": 50,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "run notes",
+    "fontSize": 15
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "b1",
+   "x": 220,
+   "y": 142,
+   "width": 380,
+   "height": 26,
+   "backgroundColor": "#ffec99",
+   "opacity": 60,
+   "label": {
+    "text": "",
+    "fontSize": 12
+   }
+  },
+  {
+   "type": "text",
+   "id": "c1",
+   "x": 230,
+   "y": 146,
+   "text": ".tern/runs/<run>/notes.md  \u00b7  the run",
+   "fontSize": 13,
+   "strokeColor": "#343a40"
+  },
+  {
+   "type": "rectangle",
+   "id": "r2",
+   "x": 20,
+   "y": 200,
+   "width": 180,
+   "height": 50,
+   "backgroundColor": "#a5d8ff",
+   "label": {
+    "text": "long-term memory",
+    "fontSize": 15
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "b2",
+   "x": 220,
+   "y": 212,
+   "width": 500,
+   "height": 26,
+   "backgroundColor": "#a5d8ff",
+   "opacity": 60,
+   "label": {
+    "text": "",
+    "fontSize": 12
+   }
+  },
+  {
+   "type": "text",
+   "id": "c2",
+   "x": 230,
+   "y": 216,
+   "text": ".tern/memories/  \u00b7  until deleted (verify before use)",
+   "fontSize": 13,
+   "strokeColor": "#343a40"
+  },
+  {
+   "type": "rectangle",
+   "id": "r3",
+   "x": 20,
+   "y": 270,
+   "width": 180,
+   "height": 50,
+   "backgroundColor": "#b2f2bb",
+   "label": {
+    "text": "the world",
+    "fontSize": 15
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "b3",
+   "x": 220,
+   "y": 282,
+   "width": 700,
+   "height": 26,
+   "backgroundColor": "#b2f2bb",
+   "opacity": 60,
+   "label": {
+    "text": "",
+    "fontSize": 12
+   }
+  },
+  {
+   "type": "text",
+   "id": "c3",
+   "x": 230,
+   "y": 286,
+   "text": "code, tests, git, issues  \u00b7  as long as it exists: the source of truth",
+   "fontSize": 13,
+   "strokeColor": "#343a40"
+  },
+  {
+   "type": "text",
+   "id": "ax",
+   "x": 220,
+   "y": 350,
+   "text": "lifetime \u2192",
+   "fontSize": 13,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "text",
+   "id": "n",
+   "x": 20,
+   "y": 380,
+   "text": "Store in memory only what the world doesn't record, and check memories against the world.",
+   "fontSize": 14,
+   "strokeColor": "#343a40"
+  }
+ ]
+}

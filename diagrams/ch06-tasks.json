@@ -1,0 +1,336 @@
+{
+ "title": "Two ways to run calls at once",
+ "elements": [
+  {
+   "type": "text",
+   "id": "t",
+   "x": 20,
+   "y": 0,
+   "text": "Two ways to run calls at once",
+   "fontSize": 24
+  },
+  {
+   "type": "rectangle",
+   "id": "zl",
+   "x": 20,
+   "y": 50,
+   "width": 390,
+   "height": 330,
+   "backgroundColor": "#e7f5ff",
+   "strokeColor": "#1971c2",
+   "strokeWidth": 1,
+   "roughness": 0,
+   "opacity": 40,
+   "roundness": {
+    "type": 3
+   }
+  },
+  {
+   "type": "text",
+   "id": "lh",
+   "x": 40,
+   "y": 62,
+   "text": "join_all: one task, many futures",
+   "fontSize": 17
+  },
+  {
+   "type": "rectangle",
+   "id": "task",
+   "x": 50,
+   "y": 100,
+   "width": 330,
+   "height": 200,
+   "backgroundColor": "#ffffff",
+   "strokeStyle": "dashed"
+  },
+  {
+   "type": "text",
+   "id": "taskl",
+   "x": 62,
+   "y": 108,
+   "text": "review_changes (one task)",
+   "fontSize": 14,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "f0",
+   "x": 70,
+   "y": 150,
+   "width": 92,
+   "height": 50,
+   "backgroundColor": "#a5d8ff",
+   "label": {
+    "text": "correctness",
+    "fontSize": 13
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "f1",
+   "x": 172,
+   "y": 150,
+   "width": 92,
+   "height": 50,
+   "backgroundColor": "#a5d8ff",
+   "label": {
+    "text": "security",
+    "fontSize": 13
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "f2",
+   "x": 274,
+   "y": 150,
+   "width": 92,
+   "height": 50,
+   "backgroundColor": "#a5d8ff",
+   "label": {
+    "text": "tests",
+    "fontSize": 13
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "diff",
+   "x": 120,
+   "y": 240,
+   "width": 190,
+   "height": 40,
+   "backgroundColor": "#fff3bf",
+   "label": {
+    "text": "&diff, &client (borrowed)",
+    "fontSize": 13
+   }
+  },
+  {
+   "type": "arrow",
+   "id": "a0",
+   "x": 116,
+   "y": 200,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     104,
+     40
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "arrow",
+   "id": "a1",
+   "x": 218,
+   "y": 200,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     2,
+     40
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "arrow",
+   "id": "a2",
+   "x": 320,
+   "y": 200,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     -100,
+     40
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "text",
+   "id": "ln",
+   "x": 40,
+   "y": 312,
+   "text": "futures borrow from the caller\nno Arc, no 'static; interleaved on one thread\ndropping the caller drops them all",
+   "fontSize": 14,
+   "strokeColor": "#343a40"
+  },
+  {
+   "type": "rectangle",
+   "id": "zr",
+   "x": 430,
+   "y": 50,
+   "width": 400,
+   "height": 330,
+   "backgroundColor": "#ebfbee",
+   "strokeColor": "#2f9e44",
+   "strokeWidth": 1,
+   "roughness": 0,
+   "opacity": 40,
+   "roundness": {
+    "type": 3
+   }
+  },
+  {
+   "type": "text",
+   "id": "rh",
+   "x": 450,
+   "y": 62,
+   "text": "JoinSet: spawned tasks",
+   "fontSize": 17
+  },
+  {
+   "type": "rectangle",
+   "id": "rt",
+   "x": 460,
+   "y": 100,
+   "width": 350,
+   "height": 60,
+   "backgroundColor": "#ffffff",
+   "strokeStyle": "dashed",
+   "label": {
+    "text": "explain_topic",
+    "fontSize": 14
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "w0",
+   "x": 470,
+   "y": 200,
+   "width": 100,
+   "height": 50,
+   "backgroundColor": "#b2f2bb",
+   "label": {
+    "text": "task 1",
+    "fontSize": 13
+   }
+  },
+  {
+   "type": "arrow",
+   "id": "b0",
+   "x": 635,
+   "y": 160,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     -115,
+     40
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "w1",
+   "x": 582,
+   "y": 200,
+   "width": 100,
+   "height": 50,
+   "backgroundColor": "#b2f2bb",
+   "label": {
+    "text": "task 2",
+    "fontSize": 13
+   }
+  },
+  {
+   "type": "arrow",
+   "id": "b1",
+   "x": 635,
+   "y": 160,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     -3,
+     40
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "w2",
+   "x": 694,
+   "y": 200,
+   "width": 100,
+   "height": 50,
+   "backgroundColor": "#b2f2bb",
+   "label": {
+    "text": "task 3",
+    "fontSize": 13
+   }
+  },
+  {
+   "type": "arrow",
+   "id": "b2",
+   "x": 635,
+   "y": 160,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     109,
+     40
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "arc",
+   "x": 500,
+   "y": 262,
+   "width": 270,
+   "height": 30,
+   "backgroundColor": "#fff3bf",
+   "label": {
+    "text": "each owns Arc<Client> + its inputs",
+    "fontSize": 13
+   }
+  },
+  {
+   "type": "text",
+   "id": "rn",
+   "x": 450,
+   "y": 312,
+   "text": "tasks run on any worker thread\nmust be 'static: move owned data in\nJoinSet aborts the rest when dropped",
+   "fontSize": 14,
+   "strokeColor": "#343a40"
+  }
+ ]
+}

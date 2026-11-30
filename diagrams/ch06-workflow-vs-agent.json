@@ -1,0 +1,400 @@
+{
+ "title": "Top: a workflow, where code calls the model, branches with if/for, and calls it again on fixed paths. Bottom: an agent, where the model decides the next action, a tool runs, and the result goes back to the model in a loop until it decides it's done.",
+ "elements": [
+  {
+   "type": "text",
+   "id": "t",
+   "x": 20,
+   "y": 0,
+   "text": "Who decides what happens next?",
+   "fontSize": 24
+  },
+  {
+   "type": "text",
+   "id": "wh",
+   "x": 20,
+   "y": 50,
+   "text": "Workflow: your code",
+   "fontSize": 17
+  },
+  {
+   "type": "rectangle",
+   "id": "w0",
+   "x": 20,
+   "y": 85,
+   "width": 90,
+   "height": 40,
+   "backgroundColor": "#e9ecef",
+   "label": {
+    "text": "input",
+    "fontSize": 14
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "w1",
+   "x": 150,
+   "y": 85,
+   "width": 110,
+   "height": 40,
+   "backgroundColor": "#d0bfff",
+   "roundness": {
+    "type": 3
+   },
+   "label": {
+    "text": "model call",
+    "fontSize": 14
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "w2",
+   "x": 300,
+   "y": 85,
+   "width": 90,
+   "height": 40,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "match / for\n(code)",
+    "fontSize": 13
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "w3",
+   "x": 430,
+   "y": 55,
+   "width": 110,
+   "height": 40,
+   "backgroundColor": "#d0bfff",
+   "roundness": {
+    "type": 3
+   },
+   "label": {
+    "text": "model call",
+    "fontSize": 14
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "w4",
+   "x": 430,
+   "y": 115,
+   "width": 110,
+   "height": 40,
+   "backgroundColor": "#d0bfff",
+   "roundness": {
+    "type": 3
+   },
+   "label": {
+    "text": "model call",
+    "fontSize": 14
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "w5",
+   "x": 580,
+   "y": 85,
+   "width": 90,
+   "height": 40,
+   "backgroundColor": "#e9ecef",
+   "label": {
+    "text": "output",
+    "fontSize": 14
+   }
+  },
+  {
+   "type": "arrow",
+   "id": "wa0",
+   "x": 110,
+   "y": 105,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     40,
+     0
+    ]
+   ],
+   "endArrowhead": "arrow"
+  },
+  {
+   "type": "arrow",
+   "id": "wa1",
+   "x": 260,
+   "y": 105,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     40,
+     0
+    ]
+   ],
+   "endArrowhead": "arrow"
+  },
+  {
+   "type": "arrow",
+   "id": "wa2",
+   "x": 390,
+   "y": 100,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     40,
+     -25
+    ]
+   ],
+   "endArrowhead": "arrow"
+  },
+  {
+   "type": "arrow",
+   "id": "wa3",
+   "x": 390,
+   "y": 110,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     40,
+     25
+    ]
+   ],
+   "endArrowhead": "arrow"
+  },
+  {
+   "type": "arrow",
+   "id": "wa4",
+   "x": 540,
+   "y": 75,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     40,
+     25
+    ]
+   ],
+   "endArrowhead": "arrow"
+  },
+  {
+   "type": "arrow",
+   "id": "wa5",
+   "x": 540,
+   "y": 135,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     40,
+     -25
+    ]
+   ],
+   "endArrowhead": "arrow"
+  },
+  {
+   "type": "text",
+   "id": "wn",
+   "x": 20,
+   "y": 170,
+   "text": "paths are fixed in code: bounded calls, testable with fakes",
+   "fontSize": 14,
+   "strokeColor": "#15803d"
+  },
+  {
+   "type": "text",
+   "id": "ah",
+   "x": 20,
+   "y": 220,
+   "text": "Agent: the model",
+   "fontSize": 17
+  },
+  {
+   "type": "rectangle",
+   "id": "a0",
+   "x": 20,
+   "y": 265,
+   "width": 90,
+   "height": 40,
+   "backgroundColor": "#e9ecef",
+   "label": {
+    "text": "goal",
+    "fontSize": 14
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "a1",
+   "x": 170,
+   "y": 255,
+   "width": 140,
+   "height": 60,
+   "backgroundColor": "#d0bfff",
+   "roundness": {
+    "type": 3
+   },
+   "label": {
+    "text": "model decides\nnext action",
+    "fontSize": 14
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "a2",
+   "x": 400,
+   "y": 265,
+   "width": 120,
+   "height": 40,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "run a tool",
+    "fontSize": 14
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "a3",
+   "x": 580,
+   "y": 265,
+   "width": 90,
+   "height": 40,
+   "backgroundColor": "#e9ecef",
+   "label": {
+    "text": "done?",
+    "fontSize": 14
+   }
+  },
+  {
+   "type": "arrow",
+   "id": "aa0",
+   "x": 110,
+   "y": 285,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     60,
+     0
+    ]
+   ],
+   "endArrowhead": "arrow"
+  },
+  {
+   "type": "arrow",
+   "id": "aa1",
+   "x": 310,
+   "y": 285,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     90,
+     0
+    ]
+   ],
+   "endArrowhead": "arrow"
+  },
+  {
+   "type": "arrow",
+   "id": "aa2",
+   "x": 460,
+   "y": 305,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     40
+    ],
+    [
+     -220,
+     40
+    ],
+    [
+     -220,
+     10
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "label": {
+    "text": "result back to the model",
+    "fontSize": 13
+   }
+  },
+  {
+   "type": "arrow",
+   "id": "aa3",
+   "x": 310,
+   "y": 265,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     -20
+    ],
+    [
+     315,
+     -20
+    ],
+    [
+     315,
+     0
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "strokeStyle": "dashed"
+  },
+  {
+   "type": "text",
+   "id": "an",
+   "x": 20,
+   "y": 380,
+   "text": "paths are decided at run time: flexible, but cost and steps depend on the model (Part III)",
+   "fontSize": 14,
+   "strokeColor": "#b91c1c"
+  }
+ ]
+}

@@ -1,0 +1,382 @@
+{
+ "title": "Bar chart of input tokens per turn for ten turns: each bar has a fixed 20,000-token base (system prompt and file) plus history that grows by 700 tokens per turn, from 20,100 at turn 1 to 26,400 at turn 10; 232,500 input tokens in total.",
+ "elements": [
+  {
+   "type": "text",
+   "id": "t",
+   "x": 20,
+   "y": 0,
+   "text": "Every turn re-sends the whole history",
+   "fontSize": 24
+  },
+  {
+   "type": "line",
+   "id": "ax",
+   "x": 60,
+   "y": 380,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     600,
+     0
+    ]
+   ],
+   "strokeColor": "#343a40",
+   "strokeWidth": 1,
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "f1",
+   "x": 70,
+   "y": 180.0,
+   "width": 46,
+   "height": 200.0,
+   "backgroundColor": "#a5d8ff"
+  },
+  {
+   "type": "rectangle",
+   "id": "h1",
+   "x": 70,
+   "y": 179.0,
+   "width": 46,
+   "height": 1.0,
+   "backgroundColor": "#ffd8a8"
+  },
+  {
+   "type": "text",
+   "id": "x1",
+   "x": 86,
+   "y": 388,
+   "text": "1",
+   "fontSize": 13
+  },
+  {
+   "type": "text",
+   "id": "v1",
+   "x": 66,
+   "y": 157.0,
+   "text": "20,100",
+   "fontSize": 12,
+   "strokeColor": "#343a40"
+  },
+  {
+   "type": "rectangle",
+   "id": "f2",
+   "x": 128,
+   "y": 180.0,
+   "width": 46,
+   "height": 200.0,
+   "backgroundColor": "#a5d8ff"
+  },
+  {
+   "type": "rectangle",
+   "id": "h2",
+   "x": 128,
+   "y": 172.0,
+   "width": 46,
+   "height": 8.0,
+   "backgroundColor": "#ffd8a8"
+  },
+  {
+   "type": "text",
+   "id": "x2",
+   "x": 144,
+   "y": 388,
+   "text": "2",
+   "fontSize": 13
+  },
+  {
+   "type": "rectangle",
+   "id": "f3",
+   "x": 186,
+   "y": 180.0,
+   "width": 46,
+   "height": 200.0,
+   "backgroundColor": "#a5d8ff"
+  },
+  {
+   "type": "rectangle",
+   "id": "h3",
+   "x": 186,
+   "y": 165.0,
+   "width": 46,
+   "height": 15.0,
+   "backgroundColor": "#ffd8a8"
+  },
+  {
+   "type": "text",
+   "id": "x3",
+   "x": 202,
+   "y": 388,
+   "text": "3",
+   "fontSize": 13
+  },
+  {
+   "type": "rectangle",
+   "id": "f4",
+   "x": 244,
+   "y": 180.0,
+   "width": 46,
+   "height": 200.0,
+   "backgroundColor": "#a5d8ff"
+  },
+  {
+   "type": "rectangle",
+   "id": "h4",
+   "x": 244,
+   "y": 158.0,
+   "width": 46,
+   "height": 22.0,
+   "backgroundColor": "#ffd8a8"
+  },
+  {
+   "type": "text",
+   "id": "x4",
+   "x": 260,
+   "y": 388,
+   "text": "4",
+   "fontSize": 13
+  },
+  {
+   "type": "rectangle",
+   "id": "f5",
+   "x": 302,
+   "y": 180.0,
+   "width": 46,
+   "height": 200.0,
+   "backgroundColor": "#a5d8ff"
+  },
+  {
+   "type": "rectangle",
+   "id": "h5",
+   "x": 302,
+   "y": 151.0,
+   "width": 46,
+   "height": 29.0,
+   "backgroundColor": "#ffd8a8"
+  },
+  {
+   "type": "text",
+   "id": "x5",
+   "x": 318,
+   "y": 388,
+   "text": "5",
+   "fontSize": 13
+  },
+  {
+   "type": "text",
+   "id": "v5",
+   "x": 298,
+   "y": 129.0,
+   "text": "22,900",
+   "fontSize": 12,
+   "strokeColor": "#343a40"
+  },
+  {
+   "type": "rectangle",
+   "id": "f6",
+   "x": 360,
+   "y": 180.0,
+   "width": 46,
+   "height": 200.0,
+   "backgroundColor": "#a5d8ff"
+  },
+  {
+   "type": "rectangle",
+   "id": "h6",
+   "x": 360,
+   "y": 144.0,
+   "width": 46,
+   "height": 36.0,
+   "backgroundColor": "#ffd8a8"
+  },
+  {
+   "type": "text",
+   "id": "x6",
+   "x": 376,
+   "y": 388,
+   "text": "6",
+   "fontSize": 13
+  },
+  {
+   "type": "rectangle",
+   "id": "f7",
+   "x": 418,
+   "y": 180.0,
+   "width": 46,
+   "height": 200.0,
+   "backgroundColor": "#a5d8ff"
+  },
+  {
+   "type": "rectangle",
+   "id": "h7",
+   "x": 418,
+   "y": 137.0,
+   "width": 46,
+   "height": 43.0,
+   "backgroundColor": "#ffd8a8"
+  },
+  {
+   "type": "text",
+   "id": "x7",
+   "x": 434,
+   "y": 388,
+   "text": "7",
+   "fontSize": 13
+  },
+  {
+   "type": "rectangle",
+   "id": "f8",
+   "x": 476,
+   "y": 180.0,
+   "width": 46,
+   "height": 200.0,
+   "backgroundColor": "#a5d8ff"
+  },
+  {
+   "type": "rectangle",
+   "id": "h8",
+   "x": 476,
+   "y": 130.0,
+   "width": 46,
+   "height": 50.0,
+   "backgroundColor": "#ffd8a8"
+  },
+  {
+   "type": "text",
+   "id": "x8",
+   "x": 492,
+   "y": 388,
+   "text": "8",
+   "fontSize": 13
+  },
+  {
+   "type": "rectangle",
+   "id": "f9",
+   "x": 534,
+   "y": 180.0,
+   "width": 46,
+   "height": 200.0,
+   "backgroundColor": "#a5d8ff"
+  },
+  {
+   "type": "rectangle",
+   "id": "h9",
+   "x": 534,
+   "y": 123.0,
+   "width": 46,
+   "height": 57.0,
+   "backgroundColor": "#ffd8a8"
+  },
+  {
+   "type": "text",
+   "id": "x9",
+   "x": 550,
+   "y": 388,
+   "text": "9",
+   "fontSize": 13
+  },
+  {
+   "type": "rectangle",
+   "id": "f10",
+   "x": 592,
+   "y": 180.0,
+   "width": 46,
+   "height": 200.0,
+   "backgroundColor": "#a5d8ff"
+  },
+  {
+   "type": "rectangle",
+   "id": "h10",
+   "x": 592,
+   "y": 116.0,
+   "width": 46,
+   "height": 64.0,
+   "backgroundColor": "#ffd8a8"
+  },
+  {
+   "type": "text",
+   "id": "x10",
+   "x": 608,
+   "y": 388,
+   "text": "10",
+   "fontSize": 13
+  },
+  {
+   "type": "text",
+   "id": "v10",
+   "x": 588,
+   "y": 94.0,
+   "text": "26,400",
+   "fontSize": 12,
+   "strokeColor": "#343a40"
+  },
+  {
+   "type": "text",
+   "id": "xl",
+   "x": 260,
+   "y": 412,
+   "text": "turn",
+   "fontSize": 14,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "lg1",
+   "x": 660,
+   "y": 120,
+   "width": 20,
+   "height": 20,
+   "backgroundColor": "#a5d8ff"
+  },
+  {
+   "type": "text",
+   "id": "lg1t",
+   "x": 690,
+   "y": 120,
+   "text": "system prompt + file (F = 20,000)",
+   "fontSize": 14
+  },
+  {
+   "type": "rectangle",
+   "id": "lg2",
+   "x": 660,
+   "y": 150,
+   "width": 20,
+   "height": 20,
+   "backgroundColor": "#ffd8a8"
+  },
+  {
+   "type": "text",
+   "id": "lg2t",
+   "x": 690,
+   "y": 150,
+   "text": "history: earlier questions\nand answers (+700 per turn)",
+   "fontSize": 14
+  },
+  {
+   "type": "text",
+   "id": "sum",
+   "x": 660,
+   "y": 220,
+   "text": "10 turns: 232,500 input tokens\nto produce 6,000 output tokens",
+   "fontSize": 15,
+   "strokeColor": "#343a40"
+  },
+  {
+   "type": "text",
+   "id": "sum2",
+   "x": 660,
+   "y": 275,
+   "text": "\u2248 $1.05 at Opus 5.5 prices\n(\u2248 $0.39 with the file cached)",
+   "fontSize": 14,
+   "strokeColor": "#757575"
+  }
+ ]
+}

@@ -1,0 +1,758 @@
+{
+ "title": "Stacked bars for 30 turns. Total input grows from 6,200 tokens to 96,100. From turn 2, almost all of each bar is read from cache at $0.20 per million, with only the newly appended 3,100 tokens written at $5.00 per million. The run costs $6.50 uncached and $1.13 cached.",
+ "elements": [
+  {
+   "type": "text",
+   "id": "t",
+   "x": 20,
+   "y": 0,
+   "text": "Input tokens per turn in a 30-turn run, and how they're billed",
+   "fontSize": 22
+  },
+  {
+   "type": "line",
+   "id": "ax",
+   "x": 60,
+   "y": 380,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     670,
+     0
+    ]
+   ],
+   "strokeColor": "#343a40",
+   "strokeWidth": 1,
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "r1",
+   "x": 66,
+   "y": 380.0,
+   "width": 16,
+   "height": 0.0,
+   "backgroundColor": "#b2f2bb",
+   "strokeWidth": 1
+  },
+  {
+   "type": "rectangle",
+   "id": "w1",
+   "x": 66,
+   "y": 361.4,
+   "width": 16,
+   "height": 18.6,
+   "backgroundColor": "#ffd8a8",
+   "strokeWidth": 1
+  },
+  {
+   "type": "text",
+   "id": "x1",
+   "x": 68,
+   "y": 386,
+   "text": "1",
+   "fontSize": 12,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "r2",
+   "x": 88,
+   "y": 361.4,
+   "width": 16,
+   "height": 18.6,
+   "backgroundColor": "#b2f2bb",
+   "strokeWidth": 1
+  },
+  {
+   "type": "rectangle",
+   "id": "w2",
+   "x": 88,
+   "y": 352.09999999999997,
+   "width": 16,
+   "height": 9.3,
+   "backgroundColor": "#ffd8a8",
+   "strokeWidth": 1
+  },
+  {
+   "type": "rectangle",
+   "id": "r3",
+   "x": 110,
+   "y": 352.1,
+   "width": 16,
+   "height": 27.900000000000002,
+   "backgroundColor": "#b2f2bb",
+   "strokeWidth": 1
+  },
+  {
+   "type": "rectangle",
+   "id": "w3",
+   "x": 110,
+   "y": 342.8,
+   "width": 16,
+   "height": 9.3,
+   "backgroundColor": "#ffd8a8",
+   "strokeWidth": 1
+  },
+  {
+   "type": "rectangle",
+   "id": "r4",
+   "x": 132,
+   "y": 342.8,
+   "width": 16,
+   "height": 37.2,
+   "backgroundColor": "#b2f2bb",
+   "strokeWidth": 1
+  },
+  {
+   "type": "rectangle",
+   "id": "w4",
+   "x": 132,
+   "y": 333.5,
+   "width": 16,
+   "height": 9.3,
+   "backgroundColor": "#ffd8a8",
+   "strokeWidth": 1
+  },
+  {
+   "type": "rectangle",
+   "id": "r5",
+   "x": 154,
+   "y": 333.5,
+   "width": 16,
+   "height": 46.5,
+   "backgroundColor": "#b2f2bb",
+   "strokeWidth": 1
+  },
+  {
+   "type": "rectangle",
+   "id": "w5",
+   "x": 154,
+   "y": 324.2,
+   "width": 16,
+   "height": 9.3,
+   "backgroundColor": "#ffd8a8",
+   "strokeWidth": 1
+  },
+  {
+   "type": "text",
+   "id": "x5",
+   "x": 156,
+   "y": 386,
+   "text": "5",
+   "fontSize": 12,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "r6",
+   "x": 176,
+   "y": 324.2,
+   "width": 16,
+   "height": 55.800000000000004,
+   "backgroundColor": "#b2f2bb",
+   "strokeWidth": 1
+  },
+  {
+   "type": "rectangle",
+   "id": "w6",
+   "x": 176,
+   "y": 314.9,
+   "width": 16,
+   "height": 9.3,
+   "backgroundColor": "#ffd8a8",
+   "strokeWidth": 1
+  },
+  {
+   "type": "rectangle",
+   "id": "r7",
+   "x": 198,
+   "y": 314.9,
+   "width": 16,
+   "height": 65.1,
+   "backgroundColor": "#b2f2bb",
+   "strokeWidth": 1
+  },
+  {
+   "type": "rectangle",
+   "id": "w7",
+   "x": 198,
+   "y": 305.59999999999997,
+   "width": 16,
+   "height": 9.3,
+   "backgroundColor": "#ffd8a8",
+   "strokeWidth": 1
+  },
+  {
+   "type": "rectangle",
+   "id": "r8",
+   "x": 220,
+   "y": 305.6,
+   "width": 16,
+   "height": 74.4,
+   "backgroundColor": "#b2f2bb",
+   "strokeWidth": 1
+  },
+  {
+   "type": "rectangle",
+   "id": "w8",
+   "x": 220,
+   "y": 296.3,
+   "width": 16,
+   "height": 9.3,
+   "backgroundColor": "#ffd8a8",
+   "strokeWidth": 1
+  },
+  {
+   "type": "rectangle",
+   "id": "r9",
+   "x": 242,
+   "y": 296.3,
+   "width": 16,
+   "height": 83.7,
+   "backgroundColor": "#b2f2bb",
+   "strokeWidth": 1
+  },
+  {
+   "type": "rectangle",
+   "id": "w9",
+   "x": 242,
+   "y": 287.0,
+   "width": 16,
+   "height": 9.3,
+   "backgroundColor": "#ffd8a8",
+   "strokeWidth": 1
+  },
+  {
+   "type": "rectangle",
+   "id": "r10",
+   "x": 264,
+   "y": 287.0,
+   "width": 16,
+   "height": 93.0,
+   "backgroundColor": "#b2f2bb",
+   "strokeWidth": 1
+  },
+  {
+   "type": "rectangle",
+   "id": "w10",
+   "x": 264,
+   "y": 277.7,
+   "width": 16,
+   "height": 9.3,
+   "backgroundColor": "#ffd8a8",
+   "strokeWidth": 1
+  },
+  {
+   "type": "text",
+   "id": "x10",
+   "x": 266,
+   "y": 386,
+   "text": "10",
+   "fontSize": 12,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "r11",
+   "x": 286,
+   "y": 277.7,
+   "width": 16,
+   "height": 102.3,
+   "backgroundColor": "#b2f2bb",
+   "strokeWidth": 1
+  },
+  {
+   "type": "rectangle",
+   "id": "w11",
+   "x": 286,
+   "y": 268.4,
+   "width": 16,
+   "height": 9.3,
+   "backgroundColor": "#ffd8a8",
+   "strokeWidth": 1
+  },
+  {
+   "type": "rectangle",
+   "id": "r12",
+   "x": 308,
+   "y": 268.4,
+   "width": 16,
+   "height": 111.60000000000001,
+   "backgroundColor": "#b2f2bb",
+   "strokeWidth": 1
+  },
+  {
+   "type": "rectangle",
+   "id": "w12",
+   "x": 308,
+   "y": 259.09999999999997,
+   "width": 16,
+   "height": 9.3,
+   "backgroundColor": "#ffd8a8",
+   "strokeWidth": 1
+  },
+  {
+   "type": "rectangle",
+   "id": "r13",
+   "x": 330,
+   "y": 259.1,
+   "width": 16,
+   "height": 120.9,
+   "backgroundColor": "#b2f2bb",
+   "strokeWidth": 1
+  },
+  {
+   "type": "rectangle",
+   "id": "w13",
+   "x": 330,
+   "y": 249.8,
+   "width": 16,
+   "height": 9.3,
+   "backgroundColor": "#ffd8a8",
+   "strokeWidth": 1
+  },
+  {
+   "type": "rectangle",
+   "id": "r14",
+   "x": 352,
+   "y": 249.8,
+   "width": 16,
+   "height": 130.2,
+   "backgroundColor": "#b2f2bb",
+   "strokeWidth": 1
+  },
+  {
+   "type": "rectangle",
+   "id": "w14",
+   "x": 352,
+   "y": 240.5,
+   "width": 16,
+   "height": 9.3,
+   "backgroundColor": "#ffd8a8",
+   "strokeWidth": 1
+  },
+  {
+   "type": "rectangle",
+   "id": "r15",
+   "x": 374,
+   "y": 240.5,
+   "width": 16,
+   "height": 139.5,
+   "backgroundColor": "#b2f2bb",
+   "strokeWidth": 1
+  },
+  {
+   "type": "rectangle",
+   "id": "w15",
+   "x": 374,
+   "y": 231.2,
+   "width": 16,
+   "height": 9.3,
+   "backgroundColor": "#ffd8a8",
+   "strokeWidth": 1
+  },
+  {
+   "type": "text",
+   "id": "x15",
+   "x": 376,
+   "y": 386,
+   "text": "15",
+   "fontSize": 12,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "r16",
+   "x": 396,
+   "y": 231.2,
+   "width": 16,
+   "height": 148.8,
+   "backgroundColor": "#b2f2bb",
+   "strokeWidth": 1
+  },
+  {
+   "type": "rectangle",
+   "id": "w16",
+   "x": 396,
+   "y": 221.89999999999998,
+   "width": 16,
+   "height": 9.3,
+   "backgroundColor": "#ffd8a8",
+   "strokeWidth": 1
+  },
+  {
+   "type": "rectangle",
+   "id": "r17",
+   "x": 418,
+   "y": 221.9,
+   "width": 16,
+   "height": 158.1,
+   "backgroundColor": "#b2f2bb",
+   "strokeWidth": 1
+  },
+  {
+   "type": "rectangle",
+   "id": "w17",
+   "x": 418,
+   "y": 212.6,
+   "width": 16,
+   "height": 9.3,
+   "backgroundColor": "#ffd8a8",
+   "strokeWidth": 1
+  },
+  {
+   "type": "rectangle",
+   "id": "r18",
+   "x": 440,
+   "y": 212.6,
+   "width": 16,
+   "height": 167.4,
+   "backgroundColor": "#b2f2bb",
+   "strokeWidth": 1
+  },
+  {
+   "type": "rectangle",
+   "id": "w18",
+   "x": 440,
+   "y": 203.29999999999998,
+   "width": 16,
+   "height": 9.3,
+   "backgroundColor": "#ffd8a8",
+   "strokeWidth": 1
+  },
+  {
+   "type": "rectangle",
+   "id": "r19",
+   "x": 462,
+   "y": 203.29999999999998,
+   "width": 16,
+   "height": 176.70000000000002,
+   "backgroundColor": "#b2f2bb",
+   "strokeWidth": 1
+  },
+  {
+   "type": "rectangle",
+   "id": "w19",
+   "x": 462,
+   "y": 193.99999999999997,
+   "width": 16,
+   "height": 9.3,
+   "backgroundColor": "#ffd8a8",
+   "strokeWidth": 1
+  },
+  {
+   "type": "rectangle",
+   "id": "r20",
+   "x": 484,
+   "y": 194.0,
+   "width": 16,
+   "height": 186.0,
+   "backgroundColor": "#b2f2bb",
+   "strokeWidth": 1
+  },
+  {
+   "type": "rectangle",
+   "id": "w20",
+   "x": 484,
+   "y": 184.7,
+   "width": 16,
+   "height": 9.3,
+   "backgroundColor": "#ffd8a8",
+   "strokeWidth": 1
+  },
+  {
+   "type": "text",
+   "id": "x20",
+   "x": 486,
+   "y": 386,
+   "text": "20",
+   "fontSize": 12,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "r21",
+   "x": 506,
+   "y": 184.7,
+   "width": 16,
+   "height": 195.3,
+   "backgroundColor": "#b2f2bb",
+   "strokeWidth": 1
+  },
+  {
+   "type": "rectangle",
+   "id": "w21",
+   "x": 506,
+   "y": 175.39999999999998,
+   "width": 16,
+   "height": 9.3,
+   "backgroundColor": "#ffd8a8",
+   "strokeWidth": 1
+  },
+  {
+   "type": "rectangle",
+   "id": "r22",
+   "x": 528,
+   "y": 175.4,
+   "width": 16,
+   "height": 204.6,
+   "backgroundColor": "#b2f2bb",
+   "strokeWidth": 1
+  },
+  {
+   "type": "rectangle",
+   "id": "w22",
+   "x": 528,
+   "y": 166.1,
+   "width": 16,
+   "height": 9.3,
+   "backgroundColor": "#ffd8a8",
+   "strokeWidth": 1
+  },
+  {
+   "type": "rectangle",
+   "id": "r23",
+   "x": 550,
+   "y": 166.1,
+   "width": 16,
+   "height": 213.9,
+   "backgroundColor": "#b2f2bb",
+   "strokeWidth": 1
+  },
+  {
+   "type": "rectangle",
+   "id": "w23",
+   "x": 550,
+   "y": 156.79999999999998,
+   "width": 16,
+   "height": 9.3,
+   "backgroundColor": "#ffd8a8",
+   "strokeWidth": 1
+  },
+  {
+   "type": "rectangle",
+   "id": "r24",
+   "x": 572,
+   "y": 156.79999999999998,
+   "width": 16,
+   "height": 223.20000000000002,
+   "backgroundColor": "#b2f2bb",
+   "strokeWidth": 1
+  },
+  {
+   "type": "rectangle",
+   "id": "w24",
+   "x": 572,
+   "y": 147.49999999999997,
+   "width": 16,
+   "height": 9.3,
+   "backgroundColor": "#ffd8a8",
+   "strokeWidth": 1
+  },
+  {
+   "type": "rectangle",
+   "id": "r25",
+   "x": 594,
+   "y": 147.5,
+   "width": 16,
+   "height": 232.5,
+   "backgroundColor": "#b2f2bb",
+   "strokeWidth": 1
+  },
+  {
+   "type": "rectangle",
+   "id": "w25",
+   "x": 594,
+   "y": 138.2,
+   "width": 16,
+   "height": 9.3,
+   "backgroundColor": "#ffd8a8",
+   "strokeWidth": 1
+  },
+  {
+   "type": "text",
+   "id": "x25",
+   "x": 596,
+   "y": 386,
+   "text": "25",
+   "fontSize": 12,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "r26",
+   "x": 616,
+   "y": 138.2,
+   "width": 16,
+   "height": 241.8,
+   "backgroundColor": "#b2f2bb",
+   "strokeWidth": 1
+  },
+  {
+   "type": "rectangle",
+   "id": "w26",
+   "x": 616,
+   "y": 128.89999999999998,
+   "width": 16,
+   "height": 9.3,
+   "backgroundColor": "#ffd8a8",
+   "strokeWidth": 1
+  },
+  {
+   "type": "rectangle",
+   "id": "r27",
+   "x": 638,
+   "y": 128.9,
+   "width": 16,
+   "height": 251.1,
+   "backgroundColor": "#b2f2bb",
+   "strokeWidth": 1
+  },
+  {
+   "type": "rectangle",
+   "id": "w27",
+   "x": 638,
+   "y": 119.60000000000001,
+   "width": 16,
+   "height": 9.3,
+   "backgroundColor": "#ffd8a8",
+   "strokeWidth": 1
+  },
+  {
+   "type": "rectangle",
+   "id": "r28",
+   "x": 660,
+   "y": 119.60000000000002,
+   "width": 16,
+   "height": 260.4,
+   "backgroundColor": "#b2f2bb",
+   "strokeWidth": 1
+  },
+  {
+   "type": "rectangle",
+   "id": "w28",
+   "x": 660,
+   "y": 110.30000000000003,
+   "width": 16,
+   "height": 9.3,
+   "backgroundColor": "#ffd8a8",
+   "strokeWidth": 1
+  },
+  {
+   "type": "rectangle",
+   "id": "r29",
+   "x": 682,
+   "y": 110.30000000000001,
+   "width": 16,
+   "height": 269.7,
+   "backgroundColor": "#b2f2bb",
+   "strokeWidth": 1
+  },
+  {
+   "type": "rectangle",
+   "id": "w29",
+   "x": 682,
+   "y": 101.00000000000001,
+   "width": 16,
+   "height": 9.3,
+   "backgroundColor": "#ffd8a8",
+   "strokeWidth": 1
+  },
+  {
+   "type": "rectangle",
+   "id": "r30",
+   "x": 704,
+   "y": 101.0,
+   "width": 16,
+   "height": 279.0,
+   "backgroundColor": "#b2f2bb",
+   "strokeWidth": 1
+  },
+  {
+   "type": "rectangle",
+   "id": "w30",
+   "x": 704,
+   "y": 91.7,
+   "width": 16,
+   "height": 9.3,
+   "backgroundColor": "#ffd8a8",
+   "strokeWidth": 1
+  },
+  {
+   "type": "text",
+   "id": "x30",
+   "x": 706,
+   "y": 386,
+   "text": "30",
+   "fontSize": 12,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "text",
+   "id": "ym",
+   "x": 20,
+   "y": 83.69999999999999,
+   "text": "96,100",
+   "fontSize": 12,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "lg1",
+   "x": 90,
+   "y": 60,
+   "width": 16,
+   "height": 16,
+   "backgroundColor": "#b2f2bb"
+  },
+  {
+   "type": "text",
+   "id": "lg1t",
+   "x": 112,
+   "y": 60,
+   "text": "read from cache: $0.20 per million",
+   "fontSize": 13
+  },
+  {
+   "type": "rectangle",
+   "id": "lg2",
+   "x": 90,
+   "y": 86,
+   "width": 16,
+   "height": 16,
+   "backgroundColor": "#ffd8a8"
+  },
+  {
+   "type": "text",
+   "id": "lg2t",
+   "x": 112,
+   "y": 86,
+   "text": "written to cache: $5.00 per million",
+   "fontSize": 13
+  },
+  {
+   "type": "text",
+   "id": "tot",
+   "x": 90,
+   "y": 122,
+   "text": "whole run: $6.50 uncached \u2192 $1.13 cached",
+   "fontSize": 14,
+   "strokeColor": "#343a40"
+  },
+  {
+   "type": "text",
+   "id": "xl",
+   "x": 300,
+   "y": 408,
+   "text": "turn",
+   "fontSize": 13,
+   "strokeColor": "#757575"
+  }
+ ]
+}

@@ -1,0 +1,219 @@
+{
+ "title": "Cases feed the real system under test, run several repetitions each. Each run gets a status (ok, error, truncated, refused); only ok runs go to graders (code checks and a model judge). The report shows rates with 95% intervals per property and tag, and paired comparisons. Every run's output, tokens, cost and grades are saved.",
+ "elements": [
+  {
+   "type": "text",
+   "id": "t",
+   "x": 20,
+   "y": 0,
+   "text": "An eval harness",
+   "fontSize": 24
+  },
+  {
+   "type": "rectangle",
+   "id": "c",
+   "x": 20,
+   "y": 70,
+   "width": 130,
+   "height": 70,
+   "backgroundColor": "#e9ecef",
+   "label": {
+    "text": "cases\n(JSONL, tagged)",
+    "fontSize": 14
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "s",
+   "x": 200,
+   "y": 70,
+   "width": 150,
+   "height": 70,
+   "backgroundColor": "#d0bfff",
+   "roundness": {
+    "type": 3
+   },
+   "label": {
+    "text": "system under test\n(real prompt, model,\ncode path) \u00d7 reps",
+    "fontSize": 13
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "st",
+   "x": 400,
+   "y": 40,
+   "width": 150,
+   "height": 40,
+   "backgroundColor": "#ffd8a8",
+   "label": {
+    "text": "status: ok / error /\ntruncated / refused",
+    "fontSize": 12
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "g",
+   "x": 400,
+   "y": 100,
+   "width": 150,
+   "height": 60,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "graders\ncode checks +\nmodel judge",
+    "fontSize": 13
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "r",
+   "x": 600,
+   "y": 70,
+   "width": 170,
+   "height": 70,
+   "backgroundColor": "#b2f2bb",
+   "label": {
+    "text": "report: rate + 95% CI\nper property & tag;\npaired comparison",
+    "fontSize": 13
+   }
+  },
+  {
+   "type": "arrow",
+   "id": "a1",
+   "x": 150,
+   "y": 105,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     50,
+     0
+    ]
+   ],
+   "endArrowhead": "arrow"
+  },
+  {
+   "type": "arrow",
+   "id": "a2",
+   "x": 350,
+   "y": 95,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     50,
+     -35
+    ]
+   ],
+   "endArrowhead": "arrow"
+  },
+  {
+   "type": "arrow",
+   "id": "a3",
+   "x": 350,
+   "y": 115,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     50,
+     15
+    ]
+   ],
+   "endArrowhead": "arrow"
+  },
+  {
+   "type": "arrow",
+   "id": "a4",
+   "x": 550,
+   "y": 60,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     50,
+     25
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "strokeStyle": "dashed"
+  },
+  {
+   "type": "arrow",
+   "id": "a5",
+   "x": 550,
+   "y": 130,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     50,
+     -15
+    ]
+   ],
+   "endArrowhead": "arrow"
+  },
+  {
+   "type": "text",
+   "id": "n1",
+   "x": 400,
+   "y": 180,
+   "text": "only 'ok' runs are graded; the rest\nare counted as infrastructure",
+   "fontSize": 13,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "tr",
+   "x": 200,
+   "y": 230,
+   "width": 350,
+   "height": 36,
+   "backgroundColor": "#a5d8ff",
+   "label": {
+    "text": "saved per (case, rep): output, tokens, cost, grades",
+    "fontSize": 13
+   }
+  },
+  {
+   "type": "arrow",
+   "id": "a6",
+   "x": 275,
+   "y": 140,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     90
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "strokeStyle": "dashed"
+  }
+ ]
+}

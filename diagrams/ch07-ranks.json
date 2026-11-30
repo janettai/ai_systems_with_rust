@@ -1,0 +1,535 @@
+{
+ "title": "BM25 ranks",
+ "elements": [
+  {
+   "type": "text",
+   "id": "t",
+   "x": 20,
+   "y": 0,
+   "text": "Where BM25 ranked the right chunk (12 questions, Rust core/alloc/std)",
+   "fontSize": 20
+  },
+  {
+   "type": "line",
+   "id": "g1",
+   "x": 240.0,
+   "y": 45,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     418
+    ]
+   ],
+   "strokeColor": "#ced4da",
+   "strokeWidth": 1,
+   "roughness": 0,
+   "strokeStyle": "dashed"
+  },
+  {
+   "type": "text",
+   "id": "gl1",
+   "x": 234.0,
+   "y": 468,
+   "text": "1",
+   "fontSize": 13,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "line",
+   "id": "g5",
+   "x": 386.7285469220453,
+   "y": 45,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     418
+    ]
+   ],
+   "strokeColor": "#ced4da",
+   "strokeWidth": 1,
+   "roughness": 0,
+   "strokeStyle": "dashed"
+  },
+  {
+   "type": "text",
+   "id": "gl5",
+   "x": 380.7285469220453,
+   "y": 468,
+   "text": "5",
+   "fontSize": 13,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "line",
+   "id": "g10",
+   "x": 449.92109248154213,
+   "y": 45,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     418
+    ]
+   ],
+   "strokeColor": "#ced4da",
+   "strokeWidth": 1,
+   "roughness": 0,
+   "strokeStyle": "dashed"
+  },
+  {
+   "type": "text",
+   "id": "gl10",
+   "x": 443.92109248154213,
+   "y": 468,
+   "text": "10",
+   "fontSize": 13,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "line",
+   "id": "g20",
+   "x": 513.1136380410389,
+   "y": 45,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     418
+    ]
+   ],
+   "strokeColor": "#ced4da",
+   "strokeWidth": 1,
+   "roughness": 0,
+   "strokeStyle": "dashed"
+  },
+  {
+   "type": "text",
+   "id": "gl20",
+   "x": 507.11363804103894,
+   "y": 468,
+   "text": "20",
+   "fontSize": 13,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "line",
+   "id": "g100",
+   "x": 659.8421849630843,
+   "y": 45,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     418
+    ]
+   ],
+   "strokeColor": "#ced4da",
+   "strokeWidth": 1,
+   "roughness": 0,
+   "strokeStyle": "dashed"
+  },
+  {
+   "type": "text",
+   "id": "gl100",
+   "x": 653.8421849630843,
+   "y": 468,
+   "text": "100",
+   "fontSize": 13,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "line",
+   "id": "g300",
+   "x": 760.0,
+   "y": 45,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     418
+    ]
+   ],
+   "strokeColor": "#ced4da",
+   "strokeWidth": 1,
+   "roughness": 0,
+   "strokeStyle": "dashed"
+  },
+  {
+   "type": "text",
+   "id": "gl300",
+   "x": 754.0,
+   "y": 468,
+   "text": "300",
+   "fontSize": 13,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "top5",
+   "x": 240,
+   "y": 45,
+   "width": 146.72854692204533,
+   "height": 418,
+   "backgroundColor": "#b2f2bb",
+   "strokeColor": "#2f9e44",
+   "strokeWidth": 1,
+   "roughness": 0,
+   "opacity": 40,
+   "roundness": {
+    "type": 3
+   }
+  },
+  {
+   "type": "text",
+   "id": "t5",
+   "x": 244,
+   "y": 30,
+   "text": "shown to the model (top 5)",
+   "fontSize": 13,
+   "strokeColor": "#15803d"
+  },
+  {
+   "type": "text",
+   "id": "nf",
+   "x": 790,
+   "y": 30,
+   "text": "not found",
+   "fontSize": 13,
+   "strokeColor": "#b91c1c"
+  },
+  {
+   "type": "text",
+   "id": "q0",
+   "x": 20,
+   "y": 55,
+   "text": "swap-remove from a vector",
+   "fontSize": 14
+  },
+  {
+   "type": "rectangle",
+   "id": "d0",
+   "x": 233.0,
+   "y": 55,
+   "width": 14,
+   "height": 14,
+   "backgroundColor": "#b2f2bb"
+  },
+  {
+   "type": "text",
+   "id": "r0",
+   "x": 252.0,
+   "y": 54,
+   "text": "1",
+   "fontSize": 13
+  },
+  {
+   "type": "text",
+   "id": "q1",
+   "x": 20,
+   "y": 89,
+   "text": "read a file into a string",
+   "fontSize": 14
+  },
+  {
+   "type": "rectangle",
+   "id": "d1",
+   "x": 233.0,
+   "y": 89,
+   "width": 14,
+   "height": 14,
+   "backgroundColor": "#b2f2bb"
+  },
+  {
+   "type": "text",
+   "id": "r1",
+   "x": 252.0,
+   "y": 88,
+   "text": "1",
+   "fontSize": 13
+  },
+  {
+   "type": "text",
+   "id": "q2",
+   "x": 20,
+   "y": 123,
+   "text": "split at first delimiter",
+   "fontSize": 14
+  },
+  {
+   "type": "rectangle",
+   "id": "d2",
+   "x": 233.0,
+   "y": 123,
+   "width": 14,
+   "height": 14,
+   "backgroundColor": "#b2f2bb"
+  },
+  {
+   "type": "text",
+   "id": "r2",
+   "x": 252.0,
+   "y": 122,
+   "text": "1",
+   "fontSize": 13
+  },
+  {
+   "type": "text",
+   "id": "q3",
+   "x": 20,
+   "y": 157,
+   "text": "is a path absolute",
+   "fontSize": 14
+  },
+  {
+   "type": "rectangle",
+   "id": "d3",
+   "x": 233.0,
+   "y": 157,
+   "width": 14,
+   "height": 14,
+   "backgroundColor": "#b2f2bb"
+  },
+  {
+   "type": "text",
+   "id": "r3",
+   "x": 252.0,
+   "y": 156,
+   "text": "1",
+   "fontSize": 13
+  },
+  {
+   "type": "text",
+   "id": "q4",
+   "x": 20,
+   "y": 191,
+   "text": "remove consecutive duplicates",
+   "fontSize": 14
+  },
+  {
+   "type": "rectangle",
+   "id": "d4",
+   "x": 233.0,
+   "y": 191,
+   "width": 14,
+   "height": 14,
+   "backgroundColor": "#b2f2bb"
+  },
+  {
+   "type": "text",
+   "id": "r4",
+   "x": 252.0,
+   "y": 190,
+   "text": "1",
+   "fontSize": 13
+  },
+  {
+   "type": "text",
+   "id": "q5",
+   "x": 20,
+   "y": 225,
+   "text": "duration from seconds",
+   "fontSize": 14
+  },
+  {
+   "type": "rectangle",
+   "id": "d5",
+   "x": 333.1578150369157,
+   "y": 225,
+   "width": 14,
+   "height": 14,
+   "backgroundColor": "#b2f2bb"
+  },
+  {
+   "type": "text",
+   "id": "r5",
+   "x": 352.1578150369157,
+   "y": 224,
+   "text": "3",
+   "fontSize": 13
+  },
+  {
+   "type": "text",
+   "id": "q6",
+   "x": 20,
+   "y": 259,
+   "text": "wait on condvar with timeout",
+   "fontSize": 14
+  },
+  {
+   "type": "rectangle",
+   "id": "d6",
+   "x": 442.92109248154213,
+   "y": 259,
+   "width": 14,
+   "height": 14,
+   "backgroundColor": "#ffec99"
+  },
+  {
+   "type": "text",
+   "id": "r6",
+   "x": 461.92109248154213,
+   "y": 258,
+   "text": "10",
+   "fontSize": 13
+  },
+  {
+   "type": "text",
+   "id": "q7",
+   "x": 20,
+   "y": 293,
+   "text": "read an environment variable",
+   "fontSize": 14
+  },
+  {
+   "type": "rectangle",
+   "id": "d7",
+   "x": 466.84020547880255,
+   "y": 293,
+   "width": 14,
+   "height": 14,
+   "backgroundColor": "#ffec99"
+  },
+  {
+   "type": "text",
+   "id": "r7",
+   "x": 485.84020547880255,
+   "y": 292,
+   "text": "13",
+   "fontSize": 13
+  },
+  {
+   "type": "text",
+   "id": "q8",
+   "x": 20,
+   "y": 327,
+   "text": "pause the current thread",
+   "fontSize": 14
+  },
+  {
+   "type": "rectangle",
+   "id": "d8",
+   "x": 593.2252965977963,
+   "y": 327,
+   "width": 14,
+   "height": 14,
+   "backgroundColor": "#ffc9c9"
+  },
+  {
+   "type": "text",
+   "id": "r8",
+   "x": 612.2252965977963,
+   "y": 326,
+   "text": "52",
+   "fontSize": 13
+  },
+  {
+   "type": "text",
+   "id": "q9",
+   "x": 20,
+   "y": 361,
+   "text": "copy a slice into a vector",
+   "fontSize": 14
+  },
+  {
+   "type": "rectangle",
+   "id": "d9",
+   "x": 750.8475458720769,
+   "y": 361,
+   "width": 14,
+   "height": 14,
+   "backgroundColor": "#ffc9c9"
+  },
+  {
+   "type": "text",
+   "id": "r9",
+   "x": 769.8475458720769,
+   "y": 360,
+   "text": "293",
+   "fontSize": 13
+  },
+  {
+   "type": "text",
+   "id": "q10",
+   "x": 20,
+   "y": 395,
+   "text": "make text all capitals",
+   "fontSize": 14
+  },
+  {
+   "type": "rectangle",
+   "id": "d10",
+   "x": 800,
+   "y": 395,
+   "width": 14,
+   "height": 14,
+   "backgroundColor": "#ffc9c9"
+  },
+  {
+   "type": "text",
+   "id": "r10",
+   "x": 820,
+   "y": 394,
+   "text": "no match",
+   "fontSize": 13,
+   "strokeColor": "#b91c1c"
+  },
+  {
+   "type": "text",
+   "id": "q11",
+   "x": 20,
+   "y": 429,
+   "text": "string of digits to integer",
+   "fontSize": 14
+  },
+  {
+   "type": "rectangle",
+   "id": "d11",
+   "x": 800,
+   "y": 429,
+   "width": 14,
+   "height": 14,
+   "backgroundColor": "#ffc9c9"
+  },
+  {
+   "type": "text",
+   "id": "r11",
+   "x": 820,
+   "y": 428,
+   "text": "not chunked (macro)",
+   "fontSize": 13,
+   "strokeColor": "#b91c1c"
+  }
+ ]
+}

@@ -1,0 +1,355 @@
+{
+ "title": "Sequence diagram. The agent reads a file and the harness records its hash h1. The user then saves a change, giving hash h2. The agent's edit, planned on h1, is refused because the current hash differs; the agent reads again and its edit is applied to the new version.",
+ "elements": [
+  {
+   "type": "text",
+   "id": "t",
+   "x": 20,
+   "y": 0,
+   "text": "The staleness check",
+   "fontSize": 24
+  },
+  {
+   "type": "rectangle",
+   "id": "lagent",
+   "x": 45,
+   "y": 50,
+   "width": 110,
+   "height": 34,
+   "backgroundColor": "#d0bfff",
+   "roundness": {
+    "type": 3
+   },
+   "label": {
+    "text": "agent",
+    "fontSize": 14
+   }
+  },
+  {
+   "type": "line",
+   "id": "llagent",
+   "x": 100,
+   "y": 84,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     380
+    ]
+   ],
+   "strokeColor": "#adb5bd",
+   "strokeWidth": 1,
+   "roughness": 0,
+   "strokeStyle": "dashed"
+  },
+  {
+   "type": "rectangle",
+   "id": "lharness",
+   "x": 275,
+   "y": 50,
+   "width": 110,
+   "height": 34,
+   "backgroundColor": "#ffec99",
+   "roundness": {
+    "type": 3
+   },
+   "label": {
+    "text": "harness",
+    "fontSize": 14
+   }
+  },
+  {
+   "type": "line",
+   "id": "llharness",
+   "x": 330,
+   "y": 84,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     380
+    ]
+   ],
+   "strokeColor": "#adb5bd",
+   "strokeWidth": 1,
+   "roughness": 0,
+   "strokeStyle": "dashed"
+  },
+  {
+   "type": "rectangle",
+   "id": "lfile",
+   "x": 505,
+   "y": 50,
+   "width": 110,
+   "height": 34,
+   "backgroundColor": "#e9ecef",
+   "roundness": {
+    "type": 3
+   },
+   "label": {
+    "text": "file",
+    "fontSize": 14
+   }
+  },
+  {
+   "type": "line",
+   "id": "llfile",
+   "x": 560,
+   "y": 84,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     380
+    ]
+   ],
+   "strokeColor": "#adb5bd",
+   "strokeWidth": 1,
+   "roughness": 0,
+   "strokeStyle": "dashed"
+  },
+  {
+   "type": "rectangle",
+   "id": "luser",
+   "x": 705,
+   "y": 50,
+   "width": 110,
+   "height": 34,
+   "backgroundColor": "#e9ecef",
+   "roundness": {
+    "type": 3
+   },
+   "label": {
+    "text": "user",
+    "fontSize": 14
+   }
+  },
+  {
+   "type": "line",
+   "id": "lluser",
+   "x": 760,
+   "y": 84,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     380
+    ]
+   ],
+   "strokeColor": "#adb5bd",
+   "strokeWidth": 1,
+   "roughness": 0,
+   "strokeStyle": "dashed"
+  },
+  {
+   "type": "arrow",
+   "id": "m1",
+   "x": 100,
+   "y": 120,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     230,
+     0
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "label": {
+    "text": "read_file p.rs",
+    "fontSize": 12
+   }
+  },
+  {
+   "type": "arrow",
+   "id": "m2",
+   "x": 330,
+   "y": 145,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     230,
+     0
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "label": {
+    "text": "read",
+    "fontSize": 12
+   }
+  },
+  {
+   "type": "text",
+   "id": "v1",
+   "x": 345,
+   "y": 160,
+   "text": "remember hash h1",
+   "fontSize": 12,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "arrow",
+   "id": "m3",
+   "x": 760,
+   "y": 215,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     -200,
+     0
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "label": {
+    "text": "user saves a change",
+    "fontSize": 12
+   }
+  },
+  {
+   "type": "text",
+   "id": "v2",
+   "x": 575,
+   "y": 232,
+   "text": "file now has hash h2",
+   "fontSize": 12,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "arrow",
+   "id": "m4",
+   "x": 100,
+   "y": 280,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     230,
+     0
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "label": {
+    "text": "edit_file p.rs (planned on h1)",
+    "fontSize": 12
+   }
+  },
+  {
+   "type": "text",
+   "id": "v3",
+   "x": 345,
+   "y": 300,
+   "text": "current h2 \u2260 h1",
+   "fontSize": 12,
+   "strokeColor": "#b91c1c"
+  },
+  {
+   "type": "arrow",
+   "id": "m5",
+   "x": 330,
+   "y": 335,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     -230,
+     0
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "strokeColor": "#b91c1c",
+   "label": {
+    "text": "error: changed since you read it",
+    "fontSize": 12
+   }
+  },
+  {
+   "type": "arrow",
+   "id": "m6",
+   "x": 100,
+   "y": 385,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     230,
+     0
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "label": {
+    "text": "read_file again \u2192 edit",
+    "fontSize": 12
+   }
+  },
+  {
+   "type": "arrow",
+   "id": "m7",
+   "x": 330,
+   "y": 420,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     230,
+     0
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "strokeColor": "#15803d",
+   "label": {
+    "text": "edit applied to h2",
+    "fontSize": 12
+   }
+  }
+ ]
+}

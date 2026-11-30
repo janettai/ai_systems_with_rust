@@ -1,0 +1,283 @@
+{
+ "title": "A request passes an input scope check, then the agent loop, where every tool call passes the action policy (allow, ask or deny); asks go to a person in the loop for outbound actions only. Outputs pass an output check with facts from the harness, producing a diff in a worktree that a person reviews and applies after the fact. Everything goes into a hash-chained audit log.",
+ "elements": [
+  {
+   "type": "text",
+   "id": "t",
+   "x": 20,
+   "y": 0,
+   "text": "Guardrails at three boundaries",
+   "fontSize": 24
+  },
+  {
+   "type": "rectangle",
+   "id": "req",
+   "x": 20,
+   "y": 90,
+   "width": 120,
+   "height": 50,
+   "backgroundColor": "#e9ecef",
+   "label": {
+    "text": "request",
+    "fontSize": 14
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "g1",
+   "x": 170,
+   "y": 70,
+   "width": 150,
+   "height": 90,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "input\nscope check:\nin scope?",
+    "fontSize": 13
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "ag",
+   "x": 360,
+   "y": 80,
+   "width": 150,
+   "height": 70,
+   "backgroundColor": "#d0bfff",
+   "roundness": {
+    "type": 3
+   },
+   "label": {
+    "text": "agent loop",
+    "fontSize": 15
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "g2",
+   "x": 360,
+   "y": 190,
+   "width": 150,
+   "height": 90,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "action\npolicy + taint:\nallow / ask / deny",
+    "fontSize": 13
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "g3",
+   "x": 550,
+   "y": 70,
+   "width": 150,
+   "height": 90,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "output\nfacts from harness,\noutbound checks",
+    "fontSize": 13
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "res",
+   "x": 740,
+   "y": 80,
+   "width": 130,
+   "height": 70,
+   "backgroundColor": "#b2f2bb",
+   "label": {
+    "text": "diff in a\nworktree",
+    "fontSize": 13
+   }
+  },
+  {
+   "type": "arrow",
+   "id": "a1",
+   "x": 140,
+   "y": 115,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     30,
+     0
+    ]
+   ],
+   "endArrowhead": "arrow"
+  },
+  {
+   "type": "arrow",
+   "id": "a2",
+   "x": 320,
+   "y": 115,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     40,
+     0
+    ]
+   ],
+   "endArrowhead": "arrow"
+  },
+  {
+   "type": "arrow",
+   "id": "a3",
+   "x": 435,
+   "y": 150,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     40
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "label": {
+    "text": "each tool call",
+    "fontSize": 12
+   }
+  },
+  {
+   "type": "arrow",
+   "id": "a4",
+   "x": 510,
+   "y": 115,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     40,
+     0
+    ]
+   ],
+   "endArrowhead": "arrow"
+  },
+  {
+   "type": "arrow",
+   "id": "a5",
+   "x": 700,
+   "y": 115,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     40,
+     0
+    ]
+   ],
+   "endArrowhead": "arrow"
+  },
+  {
+   "type": "rectangle",
+   "id": "p1",
+   "x": 360,
+   "y": 320,
+   "width": 150,
+   "height": 50,
+   "backgroundColor": "#a5d8ff",
+   "label": {
+    "text": "person, in the loop:\noutbound actions only",
+    "fontSize": 12
+   }
+  },
+  {
+   "type": "arrow",
+   "id": "p1a",
+   "x": 435,
+   "y": 280,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     40
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "label": {
+    "text": "ask",
+    "fontSize": 12
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "p2",
+   "x": 740,
+   "y": 200,
+   "width": 130,
+   "height": 60,
+   "backgroundColor": "#a5d8ff",
+   "label": {
+    "text": "person, after the\nfact: tern review\n\u2192 tern apply",
+    "fontSize": 12
+   }
+  },
+  {
+   "type": "arrow",
+   "id": "p2a",
+   "x": 805,
+   "y": 150,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     50
+    ]
+   ],
+   "endArrowhead": "arrow"
+  },
+  {
+   "type": "rectangle",
+   "id": "log",
+   "x": 20,
+   "y": 320,
+   "width": 300,
+   "height": 50,
+   "backgroundColor": "#e9ecef",
+   "label": {
+    "text": "audit log: every decision, approval, command\n(hash-chained)",
+    "fontSize": 12
+   }
+  },
+  {
+   "type": "text",
+   "id": "n",
+   "x": 20,
+   "y": 400,
+   "text": "Code checks what can be stated exactly; people decide only what needs judgment and can't wait.",
+   "fontSize": 14,
+   "strokeColor": "#343a40"
+  }
+ ]
+}

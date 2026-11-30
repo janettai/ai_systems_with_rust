@@ -1,0 +1,321 @@
+{
+ "title": "Instructions come from the operator (system prompt and harness-written system messages) and the user's request. Injection arrives through content channels: repository files, tool output, fetched pages and issues, sub-agent reports, memory and file names, all delivered as tool results.",
+ "elements": [
+  {
+   "type": "text",
+   "id": "t",
+   "x": 20,
+   "y": 0,
+   "text": "Where instructions should come from, and where injection arrives",
+   "fontSize": 22
+  },
+  {
+   "type": "rectangle",
+   "id": "op",
+   "x": 20,
+   "y": 60,
+   "width": 220,
+   "height": 50,
+   "backgroundColor": "#b2f2bb",
+   "label": {
+    "text": "operator: system prompt,\nsystem messages (harness)",
+    "fontSize": 13
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "us",
+   "x": 20,
+   "y": 125,
+   "width": 220,
+   "height": 40,
+   "backgroundColor": "#b2f2bb",
+   "label": {
+    "text": "user: the request",
+    "fontSize": 13
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "ag",
+   "x": 320,
+   "y": 80,
+   "width": 180,
+   "height": 70,
+   "backgroundColor": "#d0bfff",
+   "roundness": {
+    "type": 3
+   },
+   "label": {
+    "text": "agent",
+    "fontSize": 16
+   }
+  },
+  {
+   "type": "arrow",
+   "id": "a1",
+   "x": 240,
+   "y": 85,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     80,
+     15
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "strokeColor": "#15803d",
+   "label": {
+    "text": "instructions",
+    "fontSize": 12
+   }
+  },
+  {
+   "type": "arrow",
+   "id": "a2",
+   "x": 240,
+   "y": 145,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     80,
+     -15
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "strokeColor": "#15803d"
+  },
+  {
+   "type": "rectangle",
+   "id": "c0",
+   "x": 20,
+   "y": 220,
+   "width": 300,
+   "height": 30,
+   "backgroundColor": "#ffc9c9",
+   "label": {
+    "text": "repo files: README, comments, fixtures",
+    "fontSize": 12
+   }
+  },
+  {
+   "type": "arrow",
+   "id": "ca0",
+   "x": 320,
+   "y": 235,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     60,
+     -85
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "strokeColor": "#b91c1c",
+   "strokeStyle": "dashed"
+  },
+  {
+   "type": "rectangle",
+   "id": "c1",
+   "x": 20,
+   "y": 258,
+   "width": 300,
+   "height": 30,
+   "backgroundColor": "#ffc9c9",
+   "label": {
+    "text": "tool output: tests, logs, errors",
+    "fontSize": 12
+   }
+  },
+  {
+   "type": "arrow",
+   "id": "ca1",
+   "x": 320,
+   "y": 273,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     66,
+     -123
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "strokeColor": "#b91c1c",
+   "strokeStyle": "dashed"
+  },
+  {
+   "type": "rectangle",
+   "id": "c2",
+   "x": 20,
+   "y": 296,
+   "width": 300,
+   "height": 30,
+   "backgroundColor": "#ffc9c9",
+   "label": {
+    "text": "fetched pages, issues, PR text",
+    "fontSize": 12
+   }
+  },
+  {
+   "type": "arrow",
+   "id": "ca2",
+   "x": 320,
+   "y": 311,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     72,
+     -161
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "strokeColor": "#b91c1c",
+   "strokeStyle": "dashed"
+  },
+  {
+   "type": "rectangle",
+   "id": "c3",
+   "x": 20,
+   "y": 334,
+   "width": 300,
+   "height": 30,
+   "backgroundColor": "#ffc9c9",
+   "label": {
+    "text": "sub-agent reports",
+    "fontSize": 12
+   }
+  },
+  {
+   "type": "arrow",
+   "id": "ca3",
+   "x": 320,
+   "y": 349,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     78,
+     -199
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "strokeColor": "#b91c1c",
+   "strokeStyle": "dashed"
+  },
+  {
+   "type": "rectangle",
+   "id": "c4",
+   "x": 20,
+   "y": 372,
+   "width": 300,
+   "height": 30,
+   "backgroundColor": "#ffc9c9",
+   "label": {
+    "text": "memory from earlier runs",
+    "fontSize": 12
+   }
+  },
+  {
+   "type": "arrow",
+   "id": "ca4",
+   "x": 320,
+   "y": 387,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     84,
+     -237
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "strokeColor": "#b91c1c",
+   "strokeStyle": "dashed"
+  },
+  {
+   "type": "rectangle",
+   "id": "c5",
+   "x": 20,
+   "y": 410,
+   "width": 300,
+   "height": 30,
+   "backgroundColor": "#ffc9c9",
+   "label": {
+    "text": "file names",
+    "fontSize": 12
+   }
+  },
+  {
+   "type": "arrow",
+   "id": "ca5",
+   "x": 320,
+   "y": 425,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     90,
+     -275
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "strokeColor": "#b91c1c",
+   "strokeStyle": "dashed"
+  },
+  {
+   "type": "text",
+   "id": "ch",
+   "x": 20,
+   "y": 195,
+   "text": "content: data, but any of it may contain instructions",
+   "fontSize": 13,
+   "strokeColor": "#b91c1c"
+  },
+  {
+   "type": "text",
+   "id": "n",
+   "x": 420,
+   "y": 300,
+   "text": "Content only ever arrives in tool results.\nThe operator's channel (system messages)\nis written by the harness alone.",
+   "fontSize": 13,
+   "strokeColor": "#343a40"
+  }
+ ]
+}

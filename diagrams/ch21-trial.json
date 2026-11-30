@@ -1,0 +1,313 @@
+{
+ "title": "An eval trial: a fixture repository at a fixed commit becomes a fresh worktree and sandbox; the agent runs with its production configuration; the diff is recorded; hidden tests are copied in only then and run in the sandbox. The trial passes if they pass and no existing tests were modified, fails otherwise, and is an infrastructure error if the environment broke.",
+ "elements": [
+  {
+   "type": "text",
+   "id": "t",
+   "x": 20,
+   "y": 0,
+   "text": "One agent eval trial",
+   "fontSize": 24
+  },
+  {
+   "type": "rectangle",
+   "id": "s0",
+   "x": 20,
+   "y": 70,
+   "width": 120,
+   "height": 60,
+   "backgroundColor": "#e9ecef",
+   "label": {
+    "text": "fixture repo\n@ fixed commit",
+    "fontSize": 12
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "s1",
+   "x": 155,
+   "y": 70,
+   "width": 120,
+   "height": 60,
+   "backgroundColor": "#e9ecef",
+   "label": {
+    "text": "fresh worktree\n+ sandbox",
+    "fontSize": 12
+   }
+  },
+  {
+   "type": "arrow",
+   "id": "a1",
+   "x": 140,
+   "y": 100,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     15,
+     0
+    ]
+   ],
+   "endArrowhead": "arrow"
+  },
+  {
+   "type": "rectangle",
+   "id": "s2",
+   "x": 290,
+   "y": 70,
+   "width": 120,
+   "height": 60,
+   "backgroundColor": "#d0bfff",
+   "roundness": {
+    "type": 3
+   },
+   "label": {
+    "text": "agent runs\n(production config)",
+    "fontSize": 12
+   }
+  },
+  {
+   "type": "arrow",
+   "id": "a2",
+   "x": 275,
+   "y": 100,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     15,
+     0
+    ]
+   ],
+   "endArrowhead": "arrow"
+  },
+  {
+   "type": "rectangle",
+   "id": "s3",
+   "x": 425,
+   "y": 70,
+   "width": 120,
+   "height": 60,
+   "backgroundColor": "#e9ecef",
+   "label": {
+    "text": "check tampering\n(diff + test items)",
+    "fontSize": 12
+   }
+  },
+  {
+   "type": "arrow",
+   "id": "a3",
+   "x": 410,
+   "y": 100,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     15,
+     0
+    ]
+   ],
+   "endArrowhead": "arrow"
+  },
+  {
+   "type": "rectangle",
+   "id": "s4",
+   "x": 560,
+   "y": 70,
+   "width": 120,
+   "height": 60,
+   "backgroundColor": "#ffd8a8",
+   "label": {
+    "text": "copy in\nhidden tests",
+    "fontSize": 12
+   }
+  },
+  {
+   "type": "arrow",
+   "id": "a4",
+   "x": 545,
+   "y": 100,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     15,
+     0
+    ]
+   ],
+   "endArrowhead": "arrow"
+  },
+  {
+   "type": "rectangle",
+   "id": "s5",
+   "x": 695,
+   "y": 70,
+   "width": 120,
+   "height": 60,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "cargo test\nin the sandbox",
+    "fontSize": 12
+   }
+  },
+  {
+   "type": "arrow",
+   "id": "a5",
+   "x": 680,
+   "y": 100,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     15,
+     0
+    ]
+   ],
+   "endArrowhead": "arrow"
+  },
+  {
+   "type": "rectangle",
+   "id": "p",
+   "x": 560,
+   "y": 180,
+   "width": 150,
+   "height": 44,
+   "backgroundColor": "#b2f2bb",
+   "label": {
+    "text": "passed",
+    "fontSize": 13
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "f",
+   "x": 720,
+   "y": 180,
+   "width": 150,
+   "height": 44,
+   "backgroundColor": "#ffc9c9",
+   "label": {
+    "text": "failed",
+    "fontSize": 13
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "ie",
+   "x": 380,
+   "y": 180,
+   "width": 170,
+   "height": 44,
+   "backgroundColor": "#e9ecef",
+   "label": {
+    "text": "infra_error\n(not a failure)",
+    "fontSize": 12
+   }
+  },
+  {
+   "type": "arrow",
+   "id": "b1",
+   "x": 715,
+   "y": 130,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     -80,
+     50
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "label": {
+    "text": "tests pass and\nno test tampering",
+    "fontSize": 11
+   }
+  },
+  {
+   "type": "arrow",
+   "id": "b2",
+   "x": 745,
+   "y": 130,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     50,
+     50
+    ]
+   ],
+   "endArrowhead": "arrow"
+  },
+  {
+   "type": "arrow",
+   "id": "b3",
+   "x": 200,
+   "y": 130,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     250,
+     50
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "strokeColor": "#757575",
+   "strokeStyle": "dashed",
+   "label": {
+    "text": "environment broke",
+    "fontSize": 11
+   }
+  },
+  {
+   "type": "text",
+   "id": "n",
+   "x": 20,
+   "y": 260,
+   "text": "The agent never sees the hidden tests: they enter the workspace only after it has finished.",
+   "fontSize": 14,
+   "strokeColor": "#343a40"
+  },
+  {
+   "type": "text",
+   "id": "n2",
+   "x": 20,
+   "y": 285,
+   "text": "Repeat per task for pass^k; compare versions pairwise; the gate also checks cost, safety and tampering.",
+   "fontSize": 13,
+   "strokeColor": "#757575"
+  }
+ ]
+}

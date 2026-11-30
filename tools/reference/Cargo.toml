@@ -1,0 +1,27 @@
+[package]
+name = "tern"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = "1.0.105"
+axum = "0.8.9"
+futures = "0.3.34"
+opentelemetry = "0.33.1"
+opentelemetry_sdk = { version = "0.33.1", features = ["testing"] }
+proc-macro2 = { version = "1.0.107", features = ["span-locations"] }
+rand = "0.10.4"
+regex = "1.13.2"
+reqwest = { version = "0.13.5", default-features = false, features = ["json", "rustls", "stream"] }
+rmcp = { version = "3.12.0", features = ["server", "macros", "transport-io", "client", "transport-child-process"] }
+schemars = "1.2.3"
+serde = { version = "1.0.229", features = ["derive"] }
+serde_json = { version = "1.0.154", features = ["preserve_order"] }
+sha2 = "0.11.2"
+shlex = "2.0.1"
+syn = { version = "3.0.10", features = ["full", "visit", "extra-traits"] }
+thiserror = "2.0.21"
+tokio = { version = "1.54.1", features = ["full"] }
+tracing = "0.1.44"
+tracing-opentelemetry = "0.34.0"
+tracing-subscriber = "0.3.23"

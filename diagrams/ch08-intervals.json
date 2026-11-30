@@ -1,0 +1,439 @@
+{
+ "title": "Four horizontal confidence intervals around an 80% pass rate: 8 of 10 spans 49% to 94%; 40 of 50 spans 67% to 89%; 160 of 200 spans 74% to 85%; 800 of 1000 spans 77% to 82%.",
+ "elements": [
+  {
+   "type": "text",
+   "id": "t",
+   "x": 20,
+   "y": 0,
+   "text": "The same 80% pass rate, measured with more cases",
+   "fontSize": 22
+  },
+  {
+   "type": "line",
+   "id": "g0.4",
+   "x": 180.0,
+   "y": 45,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     250
+    ]
+   ],
+   "strokeColor": "#dee2e6",
+   "strokeWidth": 1,
+   "roughness": 0,
+   "strokeStyle": "dashed"
+  },
+  {
+   "type": "text",
+   "id": "gl0.4",
+   "x": 166.0,
+   "y": 300,
+   "text": "40%",
+   "fontSize": 12,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "line",
+   "id": "g0.5",
+   "x": 273.3333333333333,
+   "y": 45,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     250
+    ]
+   ],
+   "strokeColor": "#dee2e6",
+   "strokeWidth": 1,
+   "roughness": 0,
+   "strokeStyle": "dashed"
+  },
+  {
+   "type": "text",
+   "id": "gl0.5",
+   "x": 259.3333333333333,
+   "y": 300,
+   "text": "50%",
+   "fontSize": 12,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "line",
+   "id": "g0.6",
+   "x": 366.66666666666663,
+   "y": 45,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     250
+    ]
+   ],
+   "strokeColor": "#dee2e6",
+   "strokeWidth": 1,
+   "roughness": 0,
+   "strokeStyle": "dashed"
+  },
+  {
+   "type": "text",
+   "id": "gl0.6",
+   "x": 352.66666666666663,
+   "y": 300,
+   "text": "60%",
+   "fontSize": 12,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "line",
+   "id": "g0.7",
+   "x": 459.99999999999994,
+   "y": 45,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     250
+    ]
+   ],
+   "strokeColor": "#dee2e6",
+   "strokeWidth": 1,
+   "roughness": 0,
+   "strokeStyle": "dashed"
+  },
+  {
+   "type": "text",
+   "id": "gl0.7",
+   "x": 445.99999999999994,
+   "y": 300,
+   "text": "70%",
+   "fontSize": 12,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "line",
+   "id": "g0.8",
+   "x": 553.3333333333334,
+   "y": 45,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     250
+    ]
+   ],
+   "strokeColor": "#dee2e6",
+   "strokeWidth": 1,
+   "roughness": 0,
+   "strokeStyle": "dashed"
+  },
+  {
+   "type": "text",
+   "id": "gl0.8",
+   "x": 539.3333333333334,
+   "y": 300,
+   "text": "80%",
+   "fontSize": 12,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "line",
+   "id": "g0.9",
+   "x": 646.6666666666667,
+   "y": 45,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     250
+    ]
+   ],
+   "strokeColor": "#dee2e6",
+   "strokeWidth": 1,
+   "roughness": 0,
+   "strokeStyle": "dashed"
+  },
+  {
+   "type": "text",
+   "id": "gl0.9",
+   "x": 632.6666666666667,
+   "y": 300,
+   "text": "90%",
+   "fontSize": 12,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "line",
+   "id": "g1.0",
+   "x": 740.0,
+   "y": 45,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     250
+    ]
+   ],
+   "strokeColor": "#dee2e6",
+   "strokeWidth": 1,
+   "roughness": 0,
+   "strokeStyle": "dashed"
+  },
+  {
+   "type": "text",
+   "id": "gl1.0",
+   "x": 726.0,
+   "y": 300,
+   "text": "100%",
+   "fontSize": 12,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "text",
+   "id": "l0",
+   "x": 20,
+   "y": 62,
+   "text": "8 / 10",
+   "fontSize": 15
+  },
+  {
+   "type": "line",
+   "id": "ci0",
+   "x": 264.1463902726751,
+   "y": 70,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     422.95139161201104,
+     0
+    ]
+   ],
+   "strokeColor": "#1e40af",
+   "strokeWidth": 4,
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "p0",
+   "x": 546.3333333333334,
+   "y": 63,
+   "width": 14,
+   "height": 14,
+   "backgroundColor": "#a5d8ff",
+   "roundness": {
+    "type": 3
+   }
+  },
+  {
+   "type": "text",
+   "id": "v0",
+   "x": 697.0977818846861,
+   "y": 62,
+   "text": "49% \u2013 94%",
+   "fontSize": 13,
+   "strokeColor": "#343a40"
+  },
+  {
+   "type": "text",
+   "id": "l1",
+   "x": 20,
+   "y": 117,
+   "text": "40 / 50",
+   "fontSize": 15
+  },
+  {
+   "type": "line",
+   "id": "ci1",
+   "x": 431.6511936914712,
+   "y": 125,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     203.408260146106,
+     0
+    ]
+   ],
+   "strokeColor": "#1e40af",
+   "strokeWidth": 4,
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "p1",
+   "x": 546.3333333333334,
+   "y": 118,
+   "width": 14,
+   "height": 14,
+   "backgroundColor": "#a5d8ff",
+   "roundness": {
+    "type": 3
+   }
+  },
+  {
+   "type": "text",
+   "id": "v1",
+   "x": 645.0594538375772,
+   "y": 117,
+   "text": "67% \u2013 89%",
+   "fontSize": 13,
+   "strokeColor": "#343a40"
+  },
+  {
+   "type": "text",
+   "id": "l2",
+   "x": 20,
+   "y": 172,
+   "text": "160 / 200",
+   "fontSize": 15
+  },
+  {
+   "type": "line",
+   "id": "ci2",
+   "x": 496.53403029574275,
+   "y": 180,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     103.04484276092165,
+     0
+    ]
+   ],
+   "strokeColor": "#1e40af",
+   "strokeWidth": 4,
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "p2",
+   "x": 546.3333333333334,
+   "y": 173,
+   "width": 14,
+   "height": 14,
+   "backgroundColor": "#a5d8ff",
+   "roundness": {
+    "type": 3
+   }
+  },
+  {
+   "type": "text",
+   "id": "v2",
+   "x": 609.5788730566644,
+   "y": 172,
+   "text": "74% \u2013 85%",
+   "fontSize": 13,
+   "strokeColor": "#343a40"
+  },
+  {
+   "type": "text",
+   "id": "l3",
+   "x": 20,
+   "y": 227,
+   "text": "800 / 1000",
+   "fontSize": 15
+  },
+  {
+   "type": "line",
+   "id": "ci3",
+   "x": 529.1418363154413,
+   "y": 235,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     46.239930827405374,
+     0
+    ]
+   ],
+   "strokeColor": "#1e40af",
+   "strokeWidth": 4,
+   "roughness": 0
+  },
+  {
+   "type": "rectangle",
+   "id": "p3",
+   "x": 546.3333333333334,
+   "y": 228,
+   "width": 14,
+   "height": 14,
+   "backgroundColor": "#a5d8ff",
+   "roundness": {
+    "type": 3
+   }
+  },
+  {
+   "type": "text",
+   "id": "v3",
+   "x": 585.3817671428467,
+   "y": 227,
+   "text": "77% \u2013 82%",
+   "fontSize": 13,
+   "strokeColor": "#343a40"
+  },
+  {
+   "type": "text",
+   "id": "n",
+   "x": 20,
+   "y": 330,
+   "text": "95% intervals (Wilson). Four times the cases for half the width.",
+   "fontSize": 14,
+   "strokeColor": "#343a40"
+  }
+ ]
+}

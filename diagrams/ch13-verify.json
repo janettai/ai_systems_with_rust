@@ -1,0 +1,249 @@
+{
+ "title": "A checkpoint is taken, the agent works, then calls finish. The harness verifies that the target test and the full suite pass and the diff is small. If all pass, the run is done with a verified diff; if any fail, an error result goes back and the agent keeps working. Limits, refusals or three failed finishes end with a progress report.",
+ "elements": [
+  {
+   "type": "text",
+   "id": "t",
+   "x": 20,
+   "y": 0,
+   "text": "Done means verified",
+   "fontSize": 24
+  },
+  {
+   "type": "rectangle",
+   "id": "cp",
+   "x": 20,
+   "y": 70,
+   "width": 150,
+   "height": 50,
+   "backgroundColor": "#e9ecef",
+   "label": {
+    "text": "checkpoint\n(refs/tern/<run>)",
+    "fontSize": 13
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "w",
+   "x": 220,
+   "y": 70,
+   "width": 170,
+   "height": 50,
+   "backgroundColor": "#d0bfff",
+   "roundness": {
+    "type": 3
+   },
+   "label": {
+    "text": "agent works:\nplan, edit, run tests",
+    "fontSize": 13
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "f",
+   "x": 440,
+   "y": 70,
+   "width": 130,
+   "height": 50,
+   "backgroundColor": "#d0bfff",
+   "roundness": {
+    "type": 3
+   },
+   "label": {
+    "text": "calls finish",
+    "fontSize": 13
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "v",
+   "x": 620,
+   "y": 60,
+   "width": 170,
+   "height": 70,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "harness verifies:\ntarget passes \u00b7 suite\npasses \u00b7 diff small",
+    "fontSize": 12
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "ok",
+   "x": 620,
+   "y": 200,
+   "width": 170,
+   "height": 50,
+   "backgroundColor": "#b2f2bb",
+   "label": {
+    "text": "done: verified diff",
+    "fontSize": 13
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "no",
+   "x": 400,
+   "y": 200,
+   "width": 190,
+   "height": 50,
+   "backgroundColor": "#ffc9c9",
+   "label": {
+    "text": "error result:\n\"another test now fails\u2026\"",
+    "fontSize": 12
+   }
+  },
+  {
+   "type": "arrow",
+   "id": "a1",
+   "x": 170,
+   "y": 95,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     50,
+     0
+    ]
+   ],
+   "endArrowhead": "arrow"
+  },
+  {
+   "type": "arrow",
+   "id": "a2",
+   "x": 390,
+   "y": 95,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     50,
+     0
+    ]
+   ],
+   "endArrowhead": "arrow"
+  },
+  {
+   "type": "arrow",
+   "id": "a3",
+   "x": 570,
+   "y": 95,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     50,
+     0
+    ]
+   ],
+   "endArrowhead": "arrow"
+  },
+  {
+   "type": "arrow",
+   "id": "a4",
+   "x": 705,
+   "y": 130,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     70
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "label": {
+    "text": "all pass",
+    "fontSize": 12
+   }
+  },
+  {
+   "type": "arrow",
+   "id": "a5",
+   "x": 640,
+   "y": 130,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     -140,
+     70
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "label": {
+    "text": "any fail",
+    "fontSize": 12
+   }
+  },
+  {
+   "type": "arrow",
+   "id": "a6",
+   "x": 400,
+   "y": 225,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     -95,
+     0
+    ],
+    [
+     -95,
+     -105
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "label": {
+    "text": "keep working",
+    "fontSize": 12
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "lim",
+   "x": 20,
+   "y": 300,
+   "width": 370,
+   "height": 50,
+   "backgroundColor": "#ffd8a8",
+   "label": {
+    "text": "limit reached / refused / 3 failed finishes \u2192\nprogress report: plan + diff + how to restore",
+    "fontSize": 12
+   }
+  },
+  {
+   "type": "text",
+   "id": "n",
+   "x": 20,
+   "y": 380,
+   "text": "The model decides when to try to finish. Code decides whether it has.",
+   "fontSize": 14,
+   "strokeColor": "#343a40"
+  }
+ ]
+}

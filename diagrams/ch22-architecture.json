@@ -1,0 +1,294 @@
+{
+ "title": "tern end to end: three entry points (CLI, server, MCP) lead to an input scope check, then the agent loop with a cached prefix, model-oriented tools, planning and verification, memory and sub-agents. Every tool call passes a policy with taint tracking and approvals, executing in a sandbox. Model calls go through the reliability layer; results are verified diffs with harness-written reports; traces, metrics, transcripts and audit logs record everything; eval suites and a release gate surround it all.",
+ "elements": [
+  {
+   "type": "text",
+   "id": "t",
+   "x": 20,
+   "y": 0,
+   "text": "tern, end to end",
+   "fontSize": 24
+  },
+  {
+   "type": "rectangle",
+   "id": "in0",
+   "x": 20,
+   "y": 50,
+   "width": 250,
+   "height": 40,
+   "backgroundColor": "#e9ecef",
+   "label": {
+    "text": "CLI (1\u201317)",
+    "fontSize": 13
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "in1",
+   "x": 290,
+   "y": 50,
+   "width": 250,
+   "height": 40,
+   "backgroundColor": "#e9ecef",
+   "label": {
+    "text": "server: runs, SSE, approvals (18)",
+    "fontSize": 13
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "in2",
+   "x": 560,
+   "y": 50,
+   "width": 250,
+   "height": 40,
+   "backgroundColor": "#e9ecef",
+   "label": {
+    "text": "MCP server (22)",
+    "fontSize": 13
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "scope",
+   "x": 20,
+   "y": 110,
+   "width": 790,
+   "height": 36,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "input guardrail: is the request in scope? (17)",
+    "fontSize": 13
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "loop",
+   "x": 20,
+   "y": 160,
+   "width": 520,
+   "height": 250,
+   "backgroundColor": "#f3f0ff",
+   "strokeColor": "#9775fa",
+   "strokeWidth": 1,
+   "roughness": 0,
+   "opacity": 40,
+   "roundness": {
+    "type": 3
+   }
+  },
+  {
+   "type": "text",
+   "id": "ll",
+   "x": 34,
+   "y": 168,
+   "text": "agent loop (9, 13)",
+   "fontSize": 15,
+   "strokeColor": "#5f3dc4"
+  },
+  {
+   "type": "rectangle",
+   "id": "lp0",
+   "x": 40,
+   "y": 200,
+   "width": 240,
+   "height": 32,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "cached, frozen prefix (11)",
+    "fontSize": 12
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "lp1",
+   "x": 40,
+   "y": 240,
+   "width": 240,
+   "height": 32,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "tools designed for a model (10)",
+    "fontSize": 12
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "lp2",
+   "x": 40,
+   "y": 280,
+   "width": 240,
+   "height": 32,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "plan \u00b7 verify \u00b7 budgets (13)",
+    "fontSize": 12
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "lp3",
+   "x": 40,
+   "y": 320,
+   "width": 240,
+   "height": 32,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "memory and notes (12)",
+    "fontSize": 12
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "lp4",
+   "x": 40,
+   "y": 360,
+   "width": 240,
+   "height": 32,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "sub-agents: investigator, reviewer (14)",
+    "fontSize": 12
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "pol",
+   "x": 300,
+   "y": 200,
+   "width": 220,
+   "height": 72,
+   "backgroundColor": "#ffd8a8",
+   "label": {
+    "text": "every tool call:\npolicy + taint (15, 16)\nask \u2192 person (17)",
+    "fontSize": 12
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "sb",
+   "x": 300,
+   "y": 290,
+   "width": 220,
+   "height": 72,
+   "backgroundColor": "#b2f2bb",
+   "label": {
+    "text": "sandbox: no network,\nworking copy, limits (15)",
+    "fontSize": 12
+   }
+  },
+  {
+   "type": "arrow",
+   "id": "ps",
+   "x": 410,
+   "y": 272,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     18
+    ]
+   ],
+   "endArrowhead": "arrow"
+  },
+  {
+   "type": "rectangle",
+   "id": "model",
+   "x": 570,
+   "y": 170,
+   "width": 240,
+   "height": 60,
+   "backgroundColor": "#d0bfff",
+   "roundness": {
+    "type": 3
+   },
+   "label": {
+    "text": "model calls via reliability\nlayer: retries, deadlines (5)",
+    "fontSize": 12
+   }
+  },
+  {
+   "type": "arrow",
+   "id": "lm",
+   "x": 540,
+   "y": 200,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     30,
+     0
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "startArrowhead": "arrow"
+  },
+  {
+   "type": "rectangle",
+   "id": "res",
+   "x": 570,
+   "y": 250,
+   "width": 240,
+   "height": 70,
+   "backgroundColor": "#a5d8ff",
+   "label": {
+    "text": "result: verified diff +\nreport with harness facts\n(13, 17) \u2192 review & apply",
+    "fontSize": 12
+   }
+  },
+  {
+   "type": "arrow",
+   "id": "lr",
+   "x": 540,
+   "y": 285,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     30,
+     0
+    ]
+   ],
+   "endArrowhead": "arrow"
+  },
+  {
+   "type": "rectangle",
+   "id": "obs",
+   "x": 570,
+   "y": 340,
+   "width": 240,
+   "height": 70,
+   "backgroundColor": "#e9ecef",
+   "label": {
+    "text": "traces \u00b7 metrics \u00b7 transcripts\naudit log (17, 20)",
+    "fontSize": 12
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "ev",
+   "x": 20,
+   "y": 430,
+   "width": 790,
+   "height": 40,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "around everything: eval suites + injection suite + release gate (8, 16, 21)",
+    "fontSize": 13
+   }
+  }
+ ]
+}

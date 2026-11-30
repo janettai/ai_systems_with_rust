@@ -1,0 +1,225 @@
+{
+ "title": "A transcript: the user states the task; the assistant requests run_tests (id 1); the user message returns its result; the assistant requests two read_file calls (ids 2 and 3) in parallel; one user message returns both results; the assistant answers with end_turn.",
+ "elements": [
+  {
+   "type": "text",
+   "id": "t",
+   "x": 20,
+   "y": 0,
+   "text": "Every tool_use gets exactly one tool_result",
+   "fontSize": 24
+  },
+  {
+   "type": "text",
+   "id": "r0",
+   "x": 20,
+   "y": 65,
+   "text": "user",
+   "fontSize": 15,
+   "strokeColor": "#343a40"
+  },
+  {
+   "type": "rectangle",
+   "id": "b0",
+   "x": 120,
+   "y": 55,
+   "width": 560,
+   "height": 36,
+   "backgroundColor": "#a5d8ff",
+   "label": {
+    "text": "\"Make the parser tests pass.\"",
+    "fontSize": 13,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "r1",
+   "x": 20,
+   "y": 113,
+   "text": "assistant",
+   "fontSize": 15,
+   "strokeColor": "#343a40"
+  },
+  {
+   "type": "rectangle",
+   "id": "b1",
+   "x": 120,
+   "y": 103,
+   "width": 560,
+   "height": 36,
+   "backgroundColor": "#d0bfff",
+   "label": {
+    "text": "[thinking]  tool_use id=1 run_tests",
+    "fontSize": 13,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "r2",
+   "x": 20,
+   "y": 161,
+   "text": "user",
+   "fontSize": 15,
+   "strokeColor": "#343a40"
+  },
+  {
+   "type": "rectangle",
+   "id": "b2",
+   "x": 120,
+   "y": 151,
+   "width": 560,
+   "height": 36,
+   "backgroundColor": "#a5d8ff",
+   "label": {
+    "text": "tool_result id=1  \"test empty_header ... FAILED \u2026\"",
+    "fontSize": 13,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "r3",
+   "x": 20,
+   "y": 209,
+   "text": "assistant",
+   "fontSize": 15,
+   "strokeColor": "#343a40"
+  },
+  {
+   "type": "rectangle",
+   "id": "b3",
+   "x": 120,
+   "y": 199,
+   "width": 560,
+   "height": 36,
+   "backgroundColor": "#d0bfff",
+   "label": {
+    "text": "[thinking]  tool_use id=2 read_file   tool_use id=3 read_file",
+    "fontSize": 13,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "r4",
+   "x": 20,
+   "y": 257,
+   "text": "user",
+   "fontSize": 15,
+   "strokeColor": "#343a40"
+  },
+  {
+   "type": "rectangle",
+   "id": "b4",
+   "x": 120,
+   "y": 247,
+   "width": 560,
+   "height": 36,
+   "backgroundColor": "#a5d8ff",
+   "label": {
+    "text": "tool_result id=2  \"\u2026\"     tool_result id=3  \"\u2026\"",
+    "fontSize": 13,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "r5",
+   "x": 20,
+   "y": 305,
+   "text": "assistant",
+   "fontSize": 15,
+   "strokeColor": "#343a40"
+  },
+  {
+   "type": "rectangle",
+   "id": "b5",
+   "x": 120,
+   "y": 295,
+   "width": 560,
+   "height": 36,
+   "backgroundColor": "#d0bfff",
+   "label": {
+    "text": "[thinking]  text \"parse_header returns None \u2026\"   end_turn",
+    "fontSize": 13,
+    "mono": true
+   }
+  },
+  {
+   "type": "arrow",
+   "id": "p1",
+   "x": 680,
+   "y": 128,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     40,
+     0
+    ],
+    [
+     40,
+     48
+    ],
+    [
+     0,
+     48
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "strokeColor": "#15803d"
+  },
+  {
+   "type": "arrow",
+   "id": "p2",
+   "x": 680,
+   "y": 224,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     40,
+     0
+    ],
+    [
+     40,
+     48
+    ],
+    [
+     0,
+     48
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "strokeColor": "#15803d"
+  },
+  {
+   "type": "text",
+   "id": "n1",
+   "x": 730,
+   "y": 240,
+   "text": "parallel calls:\nall results in\none message",
+   "fontSize": 13,
+   "strokeColor": "#15803d"
+  },
+  {
+   "type": "text",
+   "id": "n",
+   "x": 20,
+   "y": 350,
+   "text": "A missing, extra or mismatched result is an API error. A failed tool still gets a result, with is_error.",
+   "fontSize": 14,
+   "strokeColor": "#343a40"
+  }
+ ]
+}

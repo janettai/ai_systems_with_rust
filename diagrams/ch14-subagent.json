@@ -1,0 +1,249 @@
+{
+ "title": "The main agent's context contains its system prompt, task, turns, an investigate call and a 12-line report. The investigator's separate context contains its own prompt and read-only tools, the question and context only, search results and 60,000 tokens of files, ending in a report. Only the checked report crosses back.",
+ "elements": [
+  {
+   "type": "text",
+   "id": "t",
+   "x": 20,
+   "y": 0,
+   "text": "A sub-agent: its own context, only the result crosses back",
+   "fontSize": 22
+  },
+  {
+   "type": "rectangle",
+   "id": "zm",
+   "x": 20,
+   "y": 50,
+   "width": 300,
+   "height": 300,
+   "backgroundColor": "#e7f5ff",
+   "strokeColor": "#4dabf7",
+   "strokeWidth": 1,
+   "roughness": 0,
+   "opacity": 40,
+   "roundness": {
+    "type": 3
+   }
+  },
+  {
+   "type": "text",
+   "id": "zml",
+   "x": 32,
+   "y": 58,
+   "text": "main agent's context",
+   "fontSize": 14,
+   "strokeColor": "#1e40af"
+  },
+  {
+   "type": "rectangle",
+   "id": "m0",
+   "x": 40,
+   "y": 90,
+   "width": 260,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "system + tools",
+    "fontSize": 12
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "m1",
+   "x": 40,
+   "y": 140,
+   "width": 260,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "task",
+    "fontSize": 12
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "m2",
+   "x": 40,
+   "y": 190,
+   "width": 260,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "turns so far\u2026",
+    "fontSize": 12
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "m3",
+   "x": 40,
+   "y": 240,
+   "width": 260,
+   "height": 40,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "investigate(question, context)",
+    "fontSize": 12
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "m4",
+   "x": 40,
+   "y": 290,
+   "width": 260,
+   "height": 46,
+   "backgroundColor": "#b2f2bb",
+   "label": {
+    "text": "report: 12 lines,\nfile:line evidence",
+    "fontSize": 12
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "zs",
+   "x": 420,
+   "y": 50,
+   "width": 330,
+   "height": 300,
+   "backgroundColor": "#f3f0ff",
+   "strokeColor": "#9775fa",
+   "strokeWidth": 1,
+   "roughness": 0,
+   "opacity": 40,
+   "roundness": {
+    "type": 3
+   }
+  },
+  {
+   "type": "text",
+   "id": "zsl",
+   "x": 432,
+   "y": 58,
+   "text": "investigator's context (discarded after)",
+   "fontSize": 14,
+   "strokeColor": "#5f3dc4"
+  },
+  {
+   "type": "rectangle",
+   "id": "s0",
+   "x": 440,
+   "y": 90,
+   "width": 290,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "its own system + read-only tools",
+    "fontSize": 12
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "s1",
+   "x": 440,
+   "y": 140,
+   "width": 290,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "question + context (only)",
+    "fontSize": 12
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "s2",
+   "x": 440,
+   "y": 190,
+   "width": 290,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "search \u2192 40 matches",
+    "fontSize": 12
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "s3",
+   "x": 440,
+   "y": 240,
+   "width": 290,
+   "height": 40,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "read 12 files: ~60,000 tokens",
+    "fontSize": 12
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "s4",
+   "x": 440,
+   "y": 290,
+   "width": 290,
+   "height": 40,
+   "backgroundColor": "#b2f2bb",
+   "label": {
+    "text": "report(answer, findings)",
+    "fontSize": 12
+   }
+  },
+  {
+   "type": "arrow",
+   "id": "a1",
+   "x": 300,
+   "y": 260,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     140,
+     -120
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "label": {
+    "text": "task",
+    "fontSize": 12
+   }
+  },
+  {
+   "type": "arrow",
+   "id": "a2",
+   "x": 440,
+   "y": 300,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     -140,
+     8
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "strokeColor": "#15803d",
+   "label": {
+    "text": "checked report",
+    "fontSize": 12
+   }
+  },
+  {
+   "type": "text",
+   "id": "n",
+   "x": 20,
+   "y": 370,
+   "text": "The main context grows by the report, not by the 60,000 tokens the investigator read.",
+   "fontSize": 14,
+   "strokeColor": "#343a40"
+  }
+ ]
+}

@@ -1,0 +1,154 @@
+{
+ "title": "Bar chart for three configurations: Opus 5.5 at medium effort costs $0.464 per run and $0.546 per completed task; Sonnet 5.5 at medium costs $0.538 per run and $0.769 per completed task; Opus at low effort with failures re-run at high costs $0.371 per run and $0.437 per completed task.",
+ "elements": [
+  {
+   "type": "text",
+   "id": "t",
+   "x": 20,
+   "y": 0,
+   "text": "Cheaper per token, dearer per completed task (illustrative)",
+   "fontSize": 21
+  },
+  {
+   "type": "text",
+   "id": "l0",
+   "x": 20,
+   "y": 68,
+   "text": "Opus 5.5, medium\n14 turns, 85% success",
+   "fontSize": 13
+  },
+  {
+   "type": "rectangle",
+   "id": "r0",
+   "x": 240,
+   "y": 60,
+   "width": 278.40000000000003,
+   "height": 30,
+   "backgroundColor": "#a5d8ff"
+  },
+  {
+   "type": "text",
+   "id": "rv0",
+   "x": 526.4000000000001,
+   "y": 66,
+   "text": "$0.464 per run",
+   "fontSize": 12,
+   "strokeColor": "#343a40"
+  },
+  {
+   "type": "rectangle",
+   "id": "c0",
+   "x": 240,
+   "y": 96,
+   "width": 327.6,
+   "height": 30,
+   "backgroundColor": "#ffd8a8"
+  },
+  {
+   "type": "text",
+   "id": "cv0",
+   "x": 575.6,
+   "y": 102,
+   "text": "$0.546 per completed task",
+   "fontSize": 12,
+   "strokeColor": "#343a40"
+  },
+  {
+   "type": "text",
+   "id": "l1",
+   "x": 20,
+   "y": 168,
+   "text": "Sonnet 5.5, medium\n30 turns, 70% success",
+   "fontSize": 13
+  },
+  {
+   "type": "rectangle",
+   "id": "r1",
+   "x": 240,
+   "y": 160,
+   "width": 322.8,
+   "height": 30,
+   "backgroundColor": "#a5d8ff"
+  },
+  {
+   "type": "text",
+   "id": "rv1",
+   "x": 570.8,
+   "y": 166,
+   "text": "$0.538 per run",
+   "fontSize": 12,
+   "strokeColor": "#343a40"
+  },
+  {
+   "type": "rectangle",
+   "id": "c1",
+   "x": 240,
+   "y": 196,
+   "width": 461.40000000000003,
+   "height": 30,
+   "backgroundColor": "#ffd8a8"
+  },
+  {
+   "type": "text",
+   "id": "cv1",
+   "x": 709.4000000000001,
+   "y": 202,
+   "text": "$0.769 per completed task",
+   "fontSize": 12,
+   "strokeColor": "#343a40"
+  },
+  {
+   "type": "text",
+   "id": "l2",
+   "x": 20,
+   "y": 268,
+   "text": "Opus: low, then medium\non failures, 85%",
+   "fontSize": 13
+  },
+  {
+   "type": "rectangle",
+   "id": "r2",
+   "x": 240,
+   "y": 260,
+   "width": 222.6,
+   "height": 30,
+   "backgroundColor": "#a5d8ff"
+  },
+  {
+   "type": "text",
+   "id": "rv2",
+   "x": 470.6,
+   "y": 266,
+   "text": "$0.371 per run",
+   "fontSize": 12,
+   "strokeColor": "#343a40"
+  },
+  {
+   "type": "rectangle",
+   "id": "c2",
+   "x": 240,
+   "y": 296,
+   "width": 262.2,
+   "height": 30,
+   "backgroundColor": "#ffd8a8"
+  },
+  {
+   "type": "text",
+   "id": "cv2",
+   "x": 510.2,
+   "y": 302,
+   "text": "$0.437 per completed task",
+   "fontSize": 12,
+   "strokeColor": "#343a40"
+  },
+  {
+   "type": "text",
+   "id": "n",
+   "x": 20,
+   "y": 370,
+   "text": "Failed attempts count: cost per completed task = total spend / tasks completed.",
+   "fontSize": 14,
+   "strokeColor": "#343a40"
+  }
+ ]
+}

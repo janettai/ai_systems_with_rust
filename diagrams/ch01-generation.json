@@ -1,0 +1,344 @@
+{
+ "title": "The model reads the token sequence, predicts a probability distribution over the next token, one token is sampled and appended, and the loop repeats until end-of-turn or max_tokens.",
+ "elements": [
+  {
+   "type": "text",
+   "id": "t",
+   "x": 20,
+   "y": 0,
+   "text": "Generation is a loop",
+   "fontSize": 24
+  },
+  {
+   "type": "rectangle",
+   "id": "k0",
+   "x": 20,
+   "y": 60,
+   "width": 62,
+   "height": 40,
+   "backgroundColor": "#a5d8ff",
+   "label": {
+    "text": "fn",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "k1",
+   "x": 86,
+   "y": 60,
+   "width": 62,
+   "height": 40,
+   "backgroundColor": "#a5d8ff",
+   "label": {
+    "text": " parse",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "k2",
+   "x": 152,
+   "y": 60,
+   "width": 62,
+   "height": 40,
+   "backgroundColor": "#a5d8ff",
+   "label": {
+    "text": "(",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "k3",
+   "x": 218,
+   "y": 60,
+   "width": 62,
+   "height": 40,
+   "backgroundColor": "#a5d8ff",
+   "label": {
+    "text": "s",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "k4",
+   "x": 284,
+   "y": 60,
+   "width": 62,
+   "height": 40,
+   "backgroundColor": "#a5d8ff",
+   "label": {
+    "text": ")",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "k5",
+   "x": 350,
+   "y": 60,
+   "width": 62,
+   "height": 40,
+   "backgroundColor": "#a5d8ff",
+   "label": {
+    "text": "->",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "knew",
+   "x": 416,
+   "y": 60,
+   "width": 70,
+   "height": 40,
+   "backgroundColor": "#ffec99",
+   "strokeStyle": "dashed",
+   "label": {
+    "text": "  ?",
+    "fontSize": 15,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "lbl",
+   "x": 20,
+   "y": 110,
+   "text": "context: every token so far (input + output generated so far)",
+   "fontSize": 14,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "m",
+   "x": 150,
+   "y": 170,
+   "width": 200,
+   "height": 60,
+   "backgroundColor": "#d0bfff",
+   "roundness": {
+    "type": 3
+   },
+   "label": {
+    "text": "model",
+    "fontSize": 18
+   }
+  },
+  {
+   "type": "arrow",
+   "id": "a1",
+   "x": 250,
+   "y": 135,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     35
+    ]
+   ],
+   "endArrowhead": "arrow"
+  },
+  {
+   "type": "text",
+   "id": "dh",
+   "x": 560,
+   "y": 150,
+   "text": "distribution over next token",
+   "fontSize": 15
+  },
+  {
+   "type": "text",
+   "id": "bt0",
+   "x": 560,
+   "y": 180,
+   "text": " Result",
+   "fontSize": 14,
+   "mono": true
+  },
+  {
+   "type": "rectangle",
+   "id": "bb0",
+   "x": 650,
+   "y": 178,
+   "width": 120,
+   "height": 18,
+   "backgroundColor": "#b2f2bb"
+  },
+  {
+   "type": "text",
+   "id": "bt1",
+   "x": 560,
+   "y": 204,
+   "text": " Option",
+   "fontSize": 14,
+   "mono": true
+  },
+  {
+   "type": "rectangle",
+   "id": "bb1",
+   "x": 650,
+   "y": 202,
+   "width": 70,
+   "height": 18,
+   "backgroundColor": "#b2f2bb"
+  },
+  {
+   "type": "text",
+   "id": "bt2",
+   "x": 560,
+   "y": 228,
+   "text": " String",
+   "fontSize": 14,
+   "mono": true
+  },
+  {
+   "type": "rectangle",
+   "id": "bb2",
+   "x": 650,
+   "y": 226,
+   "width": 40,
+   "height": 18,
+   "backgroundColor": "#b2f2bb"
+  },
+  {
+   "type": "text",
+   "id": "bt3",
+   "x": 560,
+   "y": 252,
+   "text": " {",
+   "fontSize": 14,
+   "mono": true
+  },
+  {
+   "type": "rectangle",
+   "id": "bb3",
+   "x": 650,
+   "y": 250,
+   "width": 22,
+   "height": 18,
+   "backgroundColor": "#b2f2bb"
+  },
+  {
+   "type": "text",
+   "id": "bt4",
+   "x": 560,
+   "y": 276,
+   "text": "\u2026",
+   "fontSize": 14,
+   "mono": true
+  },
+  {
+   "type": "rectangle",
+   "id": "bb4",
+   "x": 650,
+   "y": 274,
+   "width": 10,
+   "height": 18,
+   "backgroundColor": "#b2f2bb"
+  },
+  {
+   "type": "arrow",
+   "id": "a2",
+   "x": 350,
+   "y": 200,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     200,
+     0
+    ]
+   ],
+   "endArrowhead": "arrow"
+  },
+  {
+   "type": "rectangle",
+   "id": "s",
+   "x": 560,
+   "y": 320,
+   "width": 170,
+   "height": 44,
+   "backgroundColor": "#ffec99",
+   "roundness": {
+    "type": 3
+   },
+   "label": {
+    "text": "sample one token",
+    "fontSize": 15
+   }
+  },
+  {
+   "type": "arrow",
+   "id": "a3",
+   "x": 645,
+   "y": 300,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     20
+    ]
+   ],
+   "endArrowhead": "arrow"
+  },
+  {
+   "type": "arrow",
+   "id": "a4",
+   "x": 560,
+   "y": 342,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     -109,
+     0
+    ],
+    [
+     -109,
+     -242
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "label": {
+    "text": "append, run again",
+    "fontSize": 14
+   }
+  },
+  {
+   "type": "text",
+   "id": "stop",
+   "x": 20,
+   "y": 300,
+   "text": "stop when the model emits\nend-of-turn (stop_reason: end_turn)\nor output reaches max_tokens\n(stop_reason: max_tokens)",
+   "fontSize": 14,
+   "strokeColor": "#757575"
+  }
+ ]
+}

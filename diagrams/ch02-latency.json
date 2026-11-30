@@ -1,0 +1,263 @@
+{
+ "title": "A timeline: network and queueing, then prefill of all input tokens until the first event (time to first token), then thinking tokens, then visible answer tokens until the stop. TTFT grows with input; generation time is output tokens divided by tokens per second.",
+ "elements": [
+  {
+   "type": "text",
+   "id": "t",
+   "x": 20,
+   "y": 0,
+   "text": "Where the time goes in one call",
+   "fontSize": 24
+  },
+  {
+   "type": "rectangle",
+   "id": "s0",
+   "x": 20,
+   "y": 80,
+   "width": 130,
+   "height": 46,
+   "backgroundColor": "#e9ecef",
+   "label": {
+    "text": "network + queue",
+    "fontSize": 14
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "s1",
+   "x": 150,
+   "y": 80,
+   "width": 170,
+   "height": 46,
+   "backgroundColor": "#a5d8ff",
+   "label": {
+    "text": "prefill: read all input",
+    "fontSize": 14
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "s2",
+   "x": 320,
+   "y": 80,
+   "width": 200,
+   "height": 46,
+   "backgroundColor": "#d0bfff",
+   "label": {
+    "text": "thinking tokens",
+    "fontSize": 14
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "s3",
+   "x": 520,
+   "y": 80,
+   "width": 260,
+   "height": 46,
+   "backgroundColor": "#b2f2bb",
+   "label": {
+    "text": "answer tokens (visible)",
+    "fontSize": 14
+   }
+  },
+  {
+   "type": "line",
+   "id": "t0",
+   "x": 20,
+   "y": 140,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     760,
+     0
+    ]
+   ],
+   "strokeColor": "#343a40",
+   "strokeWidth": 1,
+   "roughness": 0
+  },
+  {
+   "type": "line",
+   "id": "m0",
+   "x": 20,
+   "y": 132,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     16
+    ]
+   ],
+   "strokeColor": "#343a40",
+   "strokeWidth": 1,
+   "roughness": 0
+  },
+  {
+   "type": "text",
+   "id": "ml0",
+   "x": -10,
+   "y": 155,
+   "text": "request sent",
+   "fontSize": 13,
+   "strokeColor": "#343a40"
+  },
+  {
+   "type": "line",
+   "id": "m1",
+   "x": 320,
+   "y": 132,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     16
+    ]
+   ],
+   "strokeColor": "#343a40",
+   "strokeWidth": 1,
+   "roughness": 0
+  },
+  {
+   "type": "text",
+   "id": "ml1",
+   "x": 290,
+   "y": 155,
+   "text": "first event\n(TTFT)",
+   "fontSize": 13,
+   "strokeColor": "#343a40"
+  },
+  {
+   "type": "line",
+   "id": "m2",
+   "x": 520,
+   "y": 132,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     16
+    ]
+   ],
+   "strokeColor": "#343a40",
+   "strokeWidth": 1,
+   "roughness": 0
+  },
+  {
+   "type": "text",
+   "id": "ml2",
+   "x": 490,
+   "y": 155,
+   "text": "first text",
+   "fontSize": 13,
+   "strokeColor": "#343a40"
+  },
+  {
+   "type": "line",
+   "id": "m3",
+   "x": 780,
+   "y": 132,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     16
+    ]
+   ],
+   "strokeColor": "#343a40",
+   "strokeWidth": 1,
+   "roughness": 0
+  },
+  {
+   "type": "text",
+   "id": "ml3",
+   "x": 750,
+   "y": 155,
+   "text": "stop_reason\n+ usage",
+   "fontSize": 13,
+   "strokeColor": "#343a40"
+  },
+  {
+   "type": "arrow",
+   "id": "b1",
+   "x": 20,
+   "y": 60,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     296,
+     0
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "startArrowhead": "arrow",
+   "label": {
+    "text": "grows with input tokens",
+    "fontSize": 13
+   }
+  },
+  {
+   "type": "arrow",
+   "id": "b2",
+   "x": 324,
+   "y": 60,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     456,
+     0
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "startArrowhead": "arrow",
+   "label": {
+    "text": "output_tokens / tokens-per-second (thinking is output)",
+    "fontSize": 13
+   }
+  },
+  {
+   "type": "text",
+   "id": "n",
+   "x": 20,
+   "y": 210,
+   "text": "Streaming shows text from 'first text' onwards. Without streaming, nothing appears until the end.",
+   "fontSize": 14,
+   "strokeColor": "#757575"
+  }
+ ]
+}

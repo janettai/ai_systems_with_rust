@@ -1,0 +1,193 @@
+{
+ "title": "Two columns. Free levers with no quality risk: prompt caching, input hygiene, loop hygiene, output shape, and batches for waiting work. Then trade-offs, each measured against the eval: effort, task budgets, model choice priced per completed task, and multi-model designs.",
+ "elements": [
+  {
+   "type": "text",
+   "id": "t",
+   "x": 20,
+   "y": 0,
+   "text": "Pull the free levers first",
+   "fontSize": 24
+  },
+  {
+   "type": "text",
+   "id": "fh",
+   "x": 20,
+   "y": 50,
+   "text": "free: no quality risk",
+   "fontSize": 16,
+   "strokeColor": "#15803d"
+  },
+  {
+   "type": "rectangle",
+   "id": "f0",
+   "x": 20,
+   "y": 80,
+   "width": 330,
+   "height": 36,
+   "backgroundColor": "#b2f2bb",
+   "label": {
+    "text": "1 prompt caching",
+    "fontSize": 13
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "f1",
+   "x": 20,
+   "y": 124,
+   "width": 330,
+   "height": 36,
+   "backgroundColor": "#b2f2bb",
+   "label": {
+    "text": "2 input hygiene",
+    "fontSize": 13
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "f2",
+   "x": 20,
+   "y": 168,
+   "width": 330,
+   "height": 36,
+   "backgroundColor": "#b2f2bb",
+   "label": {
+    "text": "3 loop hygiene",
+    "fontSize": 13
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "f3",
+   "x": 20,
+   "y": 212,
+   "width": 330,
+   "height": 36,
+   "backgroundColor": "#b2f2bb",
+   "label": {
+    "text": "4 output shape (not tight max_tokens)",
+    "fontSize": 13
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "f4",
+   "x": 20,
+   "y": 256,
+   "width": 330,
+   "height": 36,
+   "backgroundColor": "#b2f2bb",
+   "label": {
+    "text": "5 batches for waiting work",
+    "fontSize": 13
+   }
+  },
+  {
+   "type": "text",
+   "id": "th",
+   "x": 420,
+   "y": 50,
+   "text": "trade-offs: measure each against the eval",
+   "fontSize": 16,
+   "strokeColor": "#e67700"
+  },
+  {
+   "type": "rectangle",
+   "id": "t0",
+   "x": 420,
+   "y": 80,
+   "width": 360,
+   "height": 36,
+   "backgroundColor": "#ffd8a8",
+   "label": {
+    "text": "6 effort",
+    "fontSize": 13
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "t1",
+   "x": 420,
+   "y": 124,
+   "width": 360,
+   "height": 36,
+   "backgroundColor": "#ffd8a8",
+   "label": {
+    "text": "7 task budgets",
+    "fontSize": 13
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "t2",
+   "x": 420,
+   "y": 168,
+   "width": 360,
+   "height": 36,
+   "backgroundColor": "#ffd8a8",
+   "label": {
+    "text": "8 model choice (cost per completed task)",
+    "fontSize": 13
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "t3",
+   "x": 420,
+   "y": 212,
+   "width": 360,
+   "height": 36,
+   "backgroundColor": "#ffd8a8",
+   "label": {
+    "text": "9 multi-model: routing, escalation, sub-agents",
+    "fontSize": 13
+   }
+  },
+  {
+   "type": "arrow",
+   "id": "ar",
+   "x": 350,
+   "y": 170,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     70,
+     0
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "label": {
+    "text": "then",
+    "fontSize": 12
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "ev",
+   "x": 420,
+   "y": 270,
+   "width": 360,
+   "height": 50,
+   "backgroundColor": "#a5d8ff",
+   "label": {
+    "text": "eval: success rate + cost per completed task\n+ p95 time to result, before and after",
+    "fontSize": 12
+   }
+  },
+  {
+   "type": "text",
+   "id": "n",
+   "x": 20,
+   "y": 340,
+   "text": "Change one lever at a time. Keep it if the eval says quality held.",
+   "fontSize": 14,
+   "strokeColor": "#343a40"
+  }
+ ]
+}

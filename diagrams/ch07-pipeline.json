@@ -1,0 +1,347 @@
+{
+ "title": "Offline, the repository (595 files) is chunked by function into 16,598 chunks and indexed with BM25 and embeddings. Online, a question is searched with both, the rankings are fused to a top 30, reranked by the model to a top 6, and answered with citations. Each stage can lose the answer.",
+ "elements": [
+  {
+   "type": "text",
+   "id": "t",
+   "x": 20,
+   "y": 0,
+   "text": "Retrieve, then read",
+   "fontSize": 24
+  },
+  {
+   "type": "text",
+   "id": "oh",
+   "x": 20,
+   "y": 50,
+   "text": "offline: indexing",
+   "fontSize": 16,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "o1",
+   "x": 20,
+   "y": 80,
+   "width": 130,
+   "height": 44,
+   "backgroundColor": "#e9ecef",
+   "label": {
+    "text": "repository\n967 files",
+    "fontSize": 13
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "o2",
+   "x": 190,
+   "y": 80,
+   "width": 150,
+   "height": 44,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "chunk by function\n16,598 chunks",
+    "fontSize": 13
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "o3",
+   "x": 380,
+   "y": 60,
+   "width": 150,
+   "height": 36,
+   "backgroundColor": "#a5d8ff",
+   "label": {
+    "text": "BM25 index",
+    "fontSize": 13
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "o4",
+   "x": 380,
+   "y": 108,
+   "width": 150,
+   "height": 36,
+   "backgroundColor": "#a5d8ff",
+   "label": {
+    "text": "vectors (embeddings)",
+    "fontSize": 13
+   }
+  },
+  {
+   "type": "arrow",
+   "id": "oa1",
+   "x": 150,
+   "y": 102,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     40,
+     0
+    ]
+   ],
+   "endArrowhead": "arrow"
+  },
+  {
+   "type": "arrow",
+   "id": "oa2",
+   "x": 340,
+   "y": 95,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     40,
+     -17
+    ]
+   ],
+   "endArrowhead": "arrow"
+  },
+  {
+   "type": "arrow",
+   "id": "oa3",
+   "x": 340,
+   "y": 108,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     40,
+     18
+    ]
+   ],
+   "endArrowhead": "arrow"
+  },
+  {
+   "type": "text",
+   "id": "nh",
+   "x": 20,
+   "y": 175,
+   "text": "online: per question",
+   "fontSize": 16,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "n0",
+   "x": 20,
+   "y": 205,
+   "width": 130,
+   "height": 44,
+   "backgroundColor": "#e9ecef",
+   "label": {
+    "text": "question",
+    "fontSize": 13
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "n1",
+   "x": 190,
+   "y": 190,
+   "width": 150,
+   "height": 34,
+   "backgroundColor": "#a5d8ff",
+   "label": {
+    "text": "BM25 top 50",
+    "fontSize": 13
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "n2",
+   "x": 190,
+   "y": 234,
+   "width": 150,
+   "height": 34,
+   "backgroundColor": "#a5d8ff",
+   "label": {
+    "text": "vector top 50",
+    "fontSize": 13
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "n3",
+   "x": 380,
+   "y": 205,
+   "width": 120,
+   "height": 44,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "fuse ranks\n\u2192 top 30",
+    "fontSize": 13
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "n4",
+   "x": 540,
+   "y": 205,
+   "width": 120,
+   "height": 44,
+   "backgroundColor": "#d0bfff",
+   "roundness": {
+    "type": 3
+   },
+   "label": {
+    "text": "rerank\n\u2192 top 6",
+    "fontSize": 13
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "n5",
+   "x": 700,
+   "y": 205,
+   "width": 140,
+   "height": 44,
+   "backgroundColor": "#d0bfff",
+   "roundness": {
+    "type": 3
+   },
+   "label": {
+    "text": "answer with\ncitations",
+    "fontSize": 13
+   }
+  },
+  {
+   "type": "arrow",
+   "id": "na1",
+   "x": 150,
+   "y": 220,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     40,
+     -13
+    ]
+   ],
+   "endArrowhead": "arrow"
+  },
+  {
+   "type": "arrow",
+   "id": "na2",
+   "x": 150,
+   "y": 234,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     40,
+     17
+    ]
+   ],
+   "endArrowhead": "arrow"
+  },
+  {
+   "type": "arrow",
+   "id": "na3",
+   "x": 340,
+   "y": 207,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     40,
+     15
+    ]
+   ],
+   "endArrowhead": "arrow"
+  },
+  {
+   "type": "arrow",
+   "id": "na4",
+   "x": 340,
+   "y": 251,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     40,
+     -15
+    ]
+   ],
+   "endArrowhead": "arrow"
+  },
+  {
+   "type": "arrow",
+   "id": "na5",
+   "x": 500,
+   "y": 227,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     40,
+     0
+    ]
+   ],
+   "endArrowhead": "arrow"
+  },
+  {
+   "type": "arrow",
+   "id": "na6",
+   "x": 660,
+   "y": 227,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     40,
+     0
+    ]
+   ],
+   "endArrowhead": "arrow"
+  },
+  {
+   "type": "text",
+   "id": "lose",
+   "x": 190,
+   "y": 300,
+   "text": "each stage can lose the answer: a bad chunk boundary, a rank of 293, a cut at 6.\nThe model can only cite what reaches the last box.",
+   "fontSize": 14,
+   "strokeColor": "#b91c1c"
+  }
+ ]
+}

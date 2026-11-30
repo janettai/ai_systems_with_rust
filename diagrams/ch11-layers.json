@@ -1,0 +1,223 @@
+{
+ "title": "The context as layers from top to bottom: tools and system prompt (static), task and session context, the growing append-only turns, and the newest message. An explicit cache breakpoint sits after the system prompt and an automatic one after the turns. A change at any layer invalidates the cache below it.",
+ "elements": [
+  {
+   "type": "text",
+   "id": "t",
+   "x": 20,
+   "y": 0,
+   "text": "Order the context by stability",
+   "fontSize": 24
+  },
+  {
+   "type": "rectangle",
+   "id": "l0",
+   "x": 20,
+   "y": 50,
+   "width": 240,
+   "height": 50,
+   "backgroundColor": "#b2f2bb",
+   "label": {
+    "text": "tools",
+    "fontSize": 14
+   }
+  },
+  {
+   "type": "text",
+   "id": "d0",
+   "x": 280,
+   "y": 66.0,
+   "text": "static: identical for every request",
+   "fontSize": 14,
+   "strokeColor": "#343a40"
+  },
+  {
+   "type": "rectangle",
+   "id": "l1",
+   "x": 20,
+   "y": 106,
+   "width": 240,
+   "height": 50,
+   "backgroundColor": "#b2f2bb",
+   "label": {
+    "text": "system prompt",
+    "fontSize": 14
+   }
+  },
+  {
+   "type": "text",
+   "id": "d1",
+   "x": 280,
+   "y": 122.0,
+   "text": "static: no dates, IDs or names",
+   "fontSize": 14,
+   "strokeColor": "#343a40"
+  },
+  {
+   "type": "rectangle",
+   "id": "l2",
+   "x": 20,
+   "y": 162,
+   "width": 240,
+   "height": 40,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "task, session context",
+    "fontSize": 14
+   }
+  },
+  {
+   "type": "text",
+   "id": "d2",
+   "x": 280,
+   "y": 173.0,
+   "text": "per session",
+   "fontSize": 14,
+   "strokeColor": "#343a40"
+  },
+  {
+   "type": "rectangle",
+   "id": "l3",
+   "x": 20,
+   "y": 208,
+   "width": 240,
+   "height": 110,
+   "backgroundColor": "#ffd8a8",
+   "label": {
+    "text": "turn 1 \u2026 turn n\u22121",
+    "fontSize": 14
+   }
+  },
+  {
+   "type": "text",
+   "id": "d3",
+   "x": 280,
+   "y": 254.0,
+   "text": "growing: append-only",
+   "fontSize": 14,
+   "strokeColor": "#343a40"
+  },
+  {
+   "type": "rectangle",
+   "id": "l4",
+   "x": 20,
+   "y": 324,
+   "width": 240,
+   "height": 40,
+   "backgroundColor": "#ffc9c9",
+   "label": {
+    "text": "newest message",
+    "fontSize": 14
+   }
+  },
+  {
+   "type": "text",
+   "id": "d4",
+   "x": 280,
+   "y": 335.0,
+   "text": "per request",
+   "fontSize": 14,
+   "strokeColor": "#343a40"
+  },
+  {
+   "type": "line",
+   "id": "bp1",
+   "x": 10,
+   "y": 162,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     600,
+     0
+    ]
+   ],
+   "strokeColor": "#1e40af",
+   "strokeWidth": 2,
+   "roughness": 0,
+   "strokeStyle": "dashed"
+  },
+  {
+   "type": "text",
+   "id": "bp1l",
+   "x": 520,
+   "y": 140,
+   "text": "explicit breakpoint",
+   "fontSize": 13,
+   "strokeColor": "#1e40af"
+  },
+  {
+   "type": "line",
+   "id": "bp2",
+   "x": 10,
+   "y": 366,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     600,
+     0
+    ]
+   ],
+   "strokeColor": "#1e40af",
+   "strokeWidth": 2,
+   "roughness": 0,
+   "strokeStyle": "dashed"
+  },
+  {
+   "type": "text",
+   "id": "bp2l",
+   "x": 520,
+   "y": 344,
+   "text": "automatic breakpoint",
+   "fontSize": 13,
+   "strokeColor": "#1e40af"
+  },
+  {
+   "type": "arrow",
+   "id": "arr",
+   "x": 640,
+   "y": 60,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     340
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "text",
+   "id": "arrl",
+   "x": 655,
+   "y": 180,
+   "text": "changes more\noften \u2192",
+   "fontSize": 13,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "text",
+   "id": "n",
+   "x": 20,
+   "y": 430,
+   "text": "A change at any layer invalidates the cache for every layer below it.",
+   "fontSize": 14,
+   "strokeColor": "#343a40"
+  }
+ ]
+}

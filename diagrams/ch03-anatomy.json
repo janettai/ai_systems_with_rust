@@ -1,0 +1,139 @@
+{
+ "title": "A request split into a system prompt (context, task, constraints with reasons, output format, examples), which is stable and cacheable, and a user message holding the data in named tags plus the question, which changes per request and may be untrusted.",
+ "elements": [
+  {
+   "type": "text",
+   "id": "t",
+   "x": 20,
+   "y": 0,
+   "text": "Anatomy of a request",
+   "fontSize": 24
+  },
+  {
+   "type": "text",
+   "id": "sh",
+   "x": 20,
+   "y": 50,
+   "text": "system  (stable across requests: cacheable)",
+   "fontSize": 16
+  },
+  {
+   "type": "rectangle",
+   "id": "p0",
+   "x": 20,
+   "y": 80,
+   "width": 380,
+   "height": 28,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "context: who it's for, the situation",
+    "fontSize": 14
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "p1",
+   "x": 20,
+   "y": 114,
+   "width": 380,
+   "height": 28,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "task: what to produce",
+    "fontSize": 14
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "p2",
+   "x": 20,
+   "y": 148,
+   "width": 380,
+   "height": 28,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "constraints, each with its reason",
+    "fontSize": 14
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "p3",
+   "x": 20,
+   "y": 182,
+   "width": 380,
+   "height": 28,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "output format, as an outcome",
+    "fontSize": 14
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "p4",
+   "x": 20,
+   "y": 216,
+   "width": 380,
+   "height": 28,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "examples (several, varied) or none",
+    "fontSize": 14
+   }
+  },
+  {
+   "type": "text",
+   "id": "uh",
+   "x": 20,
+   "y": 270,
+   "text": "user message  (changes per request: may be untrusted)",
+   "fontSize": 16
+  },
+  {
+   "type": "rectangle",
+   "id": "d",
+   "x": 20,
+   "y": 300,
+   "width": 380,
+   "height": 50,
+   "backgroundColor": "#a5d8ff",
+   "label": {
+    "text": "<file path=\"src/parser.rs\">\n  1 use \u2026\n</file>",
+    "fontSize": 13,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "q",
+   "x": 20,
+   "y": 356,
+   "width": 380,
+   "height": 28,
+   "backgroundColor": "#a5d8ff",
+   "label": {
+    "text": "the question",
+    "fontSize": 14
+   }
+  },
+  {
+   "type": "text",
+   "id": "n1",
+   "x": 430,
+   "y": 90,
+   "text": "Operator instructions. Byte-identical\nacross calls, so the prompt cache\ncan reuse it (chapter 11).",
+   "fontSize": 14,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "text",
+   "id": "n2",
+   "x": 430,
+   "y": 300,
+   "text": "Data in named tags: instructions can\nrefer to it, and text inside it is\nharder to mistake for instructions\n(chapter 16).",
+   "fontSize": 14,
+   "strokeColor": "#757575"
+  }
+ ]
+}

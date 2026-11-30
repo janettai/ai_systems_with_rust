@@ -1,0 +1,219 @@
+{
+ "title": "Mid-way through generating JSON, at the category value, the model's distribution includes enum values (assertion, exception, unclear) and other tokens (probably, I, network). The others are masked out, so only schema-valid tokens can be sampled. Without an 'unclear' option the model must pick a real category.",
+ "elements": [
+  {
+   "type": "text",
+   "id": "t",
+   "x": 20,
+   "y": 0,
+   "text": "Constrained decoding: invalid tokens can't be sampled",
+   "fontSize": 24
+  },
+  {
+   "type": "rectangle",
+   "id": "ctx",
+   "x": 20,
+   "y": 60,
+   "width": 330,
+   "height": 40,
+   "backgroundColor": "#a5d8ff",
+   "label": {
+    "text": "{\"evidence\": [...], \"category\": \"",
+    "fontSize": 14,
+    "mono": true
+   }
+  },
+  {
+   "type": "arrow",
+   "id": "a1",
+   "x": 350,
+   "y": 80,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     40,
+     0
+    ]
+   ],
+   "endArrowhead": "arrow"
+  },
+  {
+   "type": "text",
+   "id": "dh",
+   "x": 400,
+   "y": 50,
+   "text": "model's distribution",
+   "fontSize": 15
+  },
+  {
+   "type": "text",
+   "id": "ct0",
+   "x": 400,
+   "y": 80,
+   "text": "assertion",
+   "fontSize": 14,
+   "mono": true,
+   "strokeColor": "#343a40"
+  },
+  {
+   "type": "rectangle",
+   "id": "cb0",
+   "x": 500,
+   "y": 78,
+   "width": 90,
+   "height": 18,
+   "backgroundColor": "#b2f2bb",
+   "opacity": 100
+  },
+  {
+   "type": "text",
+   "id": "ct1",
+   "x": 400,
+   "y": 108,
+   "text": "exception",
+   "fontSize": 14,
+   "mono": true,
+   "strokeColor": "#343a40"
+  },
+  {
+   "type": "rectangle",
+   "id": "cb1",
+   "x": 500,
+   "y": 106,
+   "width": 60,
+   "height": 18,
+   "backgroundColor": "#b2f2bb",
+   "opacity": 100
+  },
+  {
+   "type": "text",
+   "id": "ct2",
+   "x": 400,
+   "y": 136,
+   "text": "unclear",
+   "fontSize": 14,
+   "mono": true,
+   "strokeColor": "#343a40"
+  },
+  {
+   "type": "rectangle",
+   "id": "cb2",
+   "x": 500,
+   "y": 134,
+   "width": 40,
+   "height": 18,
+   "backgroundColor": "#b2f2bb",
+   "opacity": 100
+  },
+  {
+   "type": "text",
+   "id": "ct3",
+   "x": 400,
+   "y": 164,
+   "text": "probably",
+   "fontSize": 14,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "cb3",
+   "x": 500,
+   "y": 162,
+   "width": 70,
+   "height": 18,
+   "backgroundColor": "#ffc9c9",
+   "opacity": 40
+  },
+  {
+   "type": "text",
+   "id": "cx3",
+   "x": 580,
+   "y": 164,
+   "text": "\u2715 not in enum: masked",
+   "fontSize": 13,
+   "strokeColor": "#b91c1c"
+  },
+  {
+   "type": "text",
+   "id": "ct4",
+   "x": 400,
+   "y": 192,
+   "text": "I",
+   "fontSize": 14,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "cb4",
+   "x": 500,
+   "y": 190,
+   "width": 50,
+   "height": 18,
+   "backgroundColor": "#ffc9c9",
+   "opacity": 40
+  },
+  {
+   "type": "text",
+   "id": "cx4",
+   "x": 560,
+   "y": 192,
+   "text": "\u2715 not in enum: masked",
+   "fontSize": 13,
+   "strokeColor": "#b91c1c"
+  },
+  {
+   "type": "text",
+   "id": "ct5",
+   "x": 400,
+   "y": 220,
+   "text": "network",
+   "fontSize": 14,
+   "mono": true,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "cb5",
+   "x": 500,
+   "y": 218,
+   "width": 30,
+   "height": 18,
+   "backgroundColor": "#ffc9c9",
+   "opacity": 40
+  },
+  {
+   "type": "text",
+   "id": "cx5",
+   "x": 540,
+   "y": 220,
+   "text": "\u2715 not in enum: masked",
+   "fontSize": 13,
+   "strokeColor": "#b91c1c"
+  },
+  {
+   "type": "text",
+   "id": "n1",
+   "x": 20,
+   "y": 270,
+   "text": "Only tokens that keep the output schema-valid survive; one is sampled from those.",
+   "fontSize": 14,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "text",
+   "id": "n2",
+   "x": 20,
+   "y": 295,
+   "text": "If the enum has no \"unclear\", the model must pick a real category, however unsure it is.",
+   "fontSize": 14,
+   "strokeColor": "#343a40"
+  }
+ ]
+}

@@ -1,0 +1,189 @@
+{
+ "title": "Two boxes. Visible to the model: the tool's name, description, input schema, and its results and errors. Only the harness sees: the implementation, path confinement, the staleness check, the allowlist, timeouts and output limits, and read-only versus mutating scheduling.",
+ "elements": [
+  {
+   "type": "text",
+   "id": "t",
+   "x": 20,
+   "y": 0,
+   "text": "What the model sees of a tool",
+   "fontSize": 24
+  },
+  {
+   "type": "rectangle",
+   "id": "zm",
+   "x": 20,
+   "y": 50,
+   "width": 330,
+   "height": 330,
+   "backgroundColor": "#e5dbff",
+   "strokeColor": "#9775fa",
+   "strokeWidth": 1,
+   "roughness": 0,
+   "opacity": 40,
+   "roundness": {
+    "type": 3
+   }
+  },
+  {
+   "type": "text",
+   "id": "zml",
+   "x": 34,
+   "y": 58,
+   "text": "visible to the model",
+   "fontSize": 15,
+   "strokeColor": "#5f3dc4"
+  },
+  {
+   "type": "rectangle",
+   "id": "v0",
+   "x": 40,
+   "y": 90,
+   "width": 290,
+   "height": 58,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "name: edit_file",
+    "fontSize": 13
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "v1",
+   "x": 40,
+   "y": 160,
+   "width": 290,
+   "height": 58,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "description: what it does, when to use it,\nwhat's surprising",
+    "fontSize": 13
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "v2",
+   "x": 40,
+   "y": 230,
+   "width": 290,
+   "height": 58,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "input schema: old / new / path, with\nfield descriptions",
+    "fontSize": 13
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "v3",
+   "x": 40,
+   "y": 300,
+   "width": 290,
+   "height": 58,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "results & errors: \"occurs 3 times: include\nmore surrounding lines\"",
+    "fontSize": 13
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "zh",
+   "x": 390,
+   "y": 50,
+   "width": 360,
+   "height": 330,
+   "backgroundColor": "#fff3bf",
+   "strokeColor": "#fab005",
+   "strokeWidth": 1,
+   "roughness": 0,
+   "opacity": 40,
+   "roundness": {
+    "type": 3
+   }
+  },
+  {
+   "type": "text",
+   "id": "zhl",
+   "x": 404,
+   "y": 58,
+   "text": "only the harness sees",
+   "fontSize": 15,
+   "strokeColor": "#e67700"
+  },
+  {
+   "type": "rectangle",
+   "id": "h0",
+   "x": 410,
+   "y": 90,
+   "width": 320,
+   "height": 44,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "the implementation",
+    "fontSize": 13
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "h1",
+   "x": 410,
+   "y": 146,
+   "width": 320,
+   "height": 44,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "path confinement (safe_path)",
+    "fontSize": 13
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "h2",
+   "x": 410,
+   "y": 202,
+   "width": 320,
+   "height": 44,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "staleness check (read versions)",
+    "fontSize": 13
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "h3",
+   "x": 410,
+   "y": 258,
+   "width": 320,
+   "height": 44,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "allowlist, timeouts, output limits",
+    "fontSize": 13
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "h4",
+   "x": 410,
+   "y": 314,
+   "width": 320,
+   "height": 44,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "read-only vs mutating scheduling",
+    "fontSize": 13
+   }
+  },
+  {
+   "type": "text",
+   "id": "n",
+   "x": 20,
+   "y": 395,
+   "text": "Everything the model needs must be in the left box. Everything that must hold goes in the right one.",
+   "fontSize": 14,
+   "strokeColor": "#343a40"
+  }
+ ]
+}

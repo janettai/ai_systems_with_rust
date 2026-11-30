@@ -1,0 +1,248 @@
+{
+ "title": "Three columns. Won't succeed on retry: 400, 401/403, 404, 413, and a spend-cap 429; fail fast. Transient: rate-limit 429 with retry-after, 529, 500, dropped connections, timeouts; retry with backoff and jitter within a deadline. Succeeded but unusable: refusal, max_tokens, validation failure; the response depends on the cause.",
+ "elements": [
+  {
+   "type": "text",
+   "id": "t",
+   "x": 20,
+   "y": 0,
+   "text": "Classify the failure before deciding to retry",
+   "fontSize": 24
+  },
+  {
+   "type": "rectangle",
+   "id": "h0",
+   "x": 20,
+   "y": 50,
+   "width": 250,
+   "height": 40,
+   "backgroundColor": "#ffc9c9",
+   "label": {
+    "text": "won't succeed on retry",
+    "fontSize": 16
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "i00",
+   "x": 20,
+   "y": 100,
+   "width": 250,
+   "height": 28,
+   "backgroundColor": "#e9ecef",
+   "label": {
+    "text": "400 invalid request",
+    "fontSize": 13
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "i01",
+   "x": 20,
+   "y": 134,
+   "width": 250,
+   "height": 28,
+   "backgroundColor": "#e9ecef",
+   "label": {
+    "text": "401 / 403 credentials",
+    "fontSize": 13
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "i02",
+   "x": 20,
+   "y": 168,
+   "width": 250,
+   "height": 28,
+   "backgroundColor": "#e9ecef",
+   "label": {
+    "text": "404 unknown model",
+    "fontSize": 13
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "i03",
+   "x": 20,
+   "y": 202,
+   "width": 250,
+   "height": 28,
+   "backgroundColor": "#e9ecef",
+   "label": {
+    "text": "413 too large",
+    "fontSize": 13
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "i04",
+   "x": 20,
+   "y": 236,
+   "width": 250,
+   "height": 28,
+   "backgroundColor": "#e9ecef",
+   "label": {
+    "text": "429 spend cap (no retry-after)",
+    "fontSize": 13
+   }
+  },
+  {
+   "type": "text",
+   "id": "a0",
+   "x": 26,
+   "y": 290,
+   "text": "fail fast, loudly:\nit's a bug or configuration",
+   "fontSize": 14,
+   "strokeColor": "#343a40"
+  },
+  {
+   "type": "rectangle",
+   "id": "h1",
+   "x": 290,
+   "y": 50,
+   "width": 250,
+   "height": 40,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "transient",
+    "fontSize": 16
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "i10",
+   "x": 290,
+   "y": 100,
+   "width": 250,
+   "height": 28,
+   "backgroundColor": "#e9ecef",
+   "label": {
+    "text": "429 rate limited (retry-after)",
+    "fontSize": 13
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "i11",
+   "x": 290,
+   "y": 134,
+   "width": 250,
+   "height": 28,
+   "backgroundColor": "#e9ecef",
+   "label": {
+    "text": "529 overloaded",
+    "fontSize": 13
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "i12",
+   "x": 290,
+   "y": 168,
+   "width": 250,
+   "height": 28,
+   "backgroundColor": "#e9ecef",
+   "label": {
+    "text": "500 internal error",
+    "fontSize": 13
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "i13",
+   "x": 290,
+   "y": 202,
+   "width": 250,
+   "height": 28,
+   "backgroundColor": "#e9ecef",
+   "label": {
+    "text": "connection dropped",
+    "fontSize": 13
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "i14",
+   "x": 290,
+   "y": 236,
+   "width": 250,
+   "height": 28,
+   "backgroundColor": "#e9ecef",
+   "label": {
+    "text": "attempt timed out",
+    "fontSize": 13
+   }
+  },
+  {
+   "type": "text",
+   "id": "a1",
+   "x": 296,
+   "y": 290,
+   "text": "retry with backoff + jitter,\nwithin a deadline",
+   "fontSize": 14,
+   "strokeColor": "#343a40"
+  },
+  {
+   "type": "rectangle",
+   "id": "h2",
+   "x": 560,
+   "y": 50,
+   "width": 250,
+   "height": 40,
+   "backgroundColor": "#ffd8a8",
+   "label": {
+    "text": "succeeded, unusable",
+    "fontSize": 16
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "i20",
+   "x": 560,
+   "y": 100,
+   "width": 250,
+   "height": 28,
+   "backgroundColor": "#e9ecef",
+   "label": {
+    "text": "stop_reason: refusal",
+    "fontSize": 13
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "i21",
+   "x": 560,
+   "y": 134,
+   "width": 250,
+   "height": 28,
+   "backgroundColor": "#e9ecef",
+   "label": {
+    "text": "stop_reason: max_tokens",
+    "fontSize": 13
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "i22",
+   "x": 560,
+   "y": 168,
+   "width": 250,
+   "height": 28,
+   "backgroundColor": "#e9ecef",
+   "label": {
+    "text": "fails validation (ch. 4)",
+    "fontSize": 13
+   }
+  },
+  {
+   "type": "text",
+   "id": "a2",
+   "x": 566,
+   "y": 290,
+   "text": "depends on why: fallback,\nraise the limit, or re-ask",
+   "fontSize": 14,
+   "strokeColor": "#343a40"
+  }
+ ]
+}

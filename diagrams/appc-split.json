@@ -1,0 +1,207 @@
+{
+ "title": "Two columns comparing your own harness, where you build and operate the agent loop, built-in tools, sandboxes, sessions, approval and budget mechanisms and traces, with a hosted platform, where the provider operates them. Yours either way: the task specification, tool design, definition of done, policies, evals and injection defenses.",
+ "elements": [
+  {
+   "type": "text",
+   "id": "t",
+   "x": 20,
+   "y": 0,
+   "text": "Who runs what",
+   "fontSize": 24
+  },
+  {
+   "type": "text",
+   "id": "h1",
+   "x": 20,
+   "y": 50,
+   "text": "your own harness (this book)",
+   "fontSize": 16
+  },
+  {
+   "type": "text",
+   "id": "h2",
+   "x": 440,
+   "y": 50,
+   "text": "hosted agent platform",
+   "fontSize": 16
+  },
+  {
+   "type": "rectangle",
+   "id": "l0",
+   "x": 20,
+   "y": 85,
+   "width": 360,
+   "height": 32,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "agent loop",
+    "fontSize": 12
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "r0",
+   "x": 440,
+   "y": 85,
+   "width": 360,
+   "height": 32,
+   "backgroundColor": "#b2f2bb",
+   "label": {
+    "text": "agent loop",
+    "fontSize": 12
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "l1",
+   "x": 20,
+   "y": 125,
+   "width": 360,
+   "height": 32,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "built-in tools",
+    "fontSize": 12
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "r1",
+   "x": 440,
+   "y": 125,
+   "width": 360,
+   "height": 32,
+   "backgroundColor": "#b2f2bb",
+   "label": {
+    "text": "built-in tools",
+    "fontSize": 12
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "l2",
+   "x": 20,
+   "y": 165,
+   "width": 360,
+   "height": 32,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "sandbox per session",
+    "fontSize": 12
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "r2",
+   "x": 440,
+   "y": 165,
+   "width": 360,
+   "height": 32,
+   "backgroundColor": "#b2f2bb",
+   "label": {
+    "text": "sandbox per session",
+    "fontSize": 12
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "l3",
+   "x": 20,
+   "y": 205,
+   "width": 360,
+   "height": 32,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "sessions & event stream",
+    "fontSize": 12
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "r3",
+   "x": 440,
+   "y": 205,
+   "width": 360,
+   "height": 32,
+   "backgroundColor": "#b2f2bb",
+   "label": {
+    "text": "sessions & event stream",
+    "fontSize": 12
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "l4",
+   "x": 20,
+   "y": 245,
+   "width": 360,
+   "height": 32,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "approvals & budgets (mechanism)",
+    "fontSize": 12
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "r4",
+   "x": 440,
+   "y": 245,
+   "width": 360,
+   "height": 32,
+   "backgroundColor": "#b2f2bb",
+   "label": {
+    "text": "approvals & budgets (mechanism)",
+    "fontSize": 12
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "l5",
+   "x": 20,
+   "y": 285,
+   "width": 360,
+   "height": 32,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "traces",
+    "fontSize": 12
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "r5",
+   "x": 440,
+   "y": 285,
+   "width": 360,
+   "height": 32,
+   "backgroundColor": "#b2f2bb",
+   "label": {
+    "text": "traces",
+    "fontSize": 12
+   }
+  },
+  {
+   "type": "text",
+   "id": "k1",
+   "x": 20,
+   "y": 335,
+   "text": "yellow: you build and operate it      green: the provider operates it",
+   "fontSize": 12,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "rectangle",
+   "id": "yours",
+   "x": 20,
+   "y": 365,
+   "width": 780,
+   "height": 60,
+   "backgroundColor": "#a5d8ff",
+   "label": {
+    "text": "yours either way: the task spec \u00b7 tool design \u00b7 definition of done \u00b7 policies \u00b7 evals \u00b7 injection defenses",
+    "fontSize": 13
+   }
+  }
+ ]
+}

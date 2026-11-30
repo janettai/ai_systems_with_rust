@@ -1,0 +1,203 @@
+{
+ "title": "A run produces three signals: traces (a tree of spans, metadata only, sampled) answering why this run behaved as it did; metrics (counters and histograms with small fixed labels, kept for months) answering how the system is doing; and transcripts (exact requests and responses, redacted, access-controlled, kept 14 days) answering what the model saw. They are linked by run IDs and request IDs.",
+ "elements": [
+  {
+   "type": "text",
+   "id": "t",
+   "x": 20,
+   "y": 0,
+   "text": "One run, three views",
+   "fontSize": 24
+  },
+  {
+   "type": "rectangle",
+   "id": "run",
+   "x": 390,
+   "y": 50,
+   "width": 180,
+   "height": 50,
+   "backgroundColor": "#d0bfff",
+   "roundness": {
+    "type": 3
+   },
+   "label": {
+    "text": "tern run 7f3a",
+    "fontSize": 15
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "h0",
+   "x": 150,
+   "y": 150,
+   "width": 200,
+   "height": 36,
+   "backgroundColor": "#a5d8ff",
+   "label": {
+    "text": "traces",
+    "fontSize": 15
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "b0",
+   "x": 150,
+   "y": 192,
+   "width": 200,
+   "height": 80,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "tree of spans: run \u2192 turn \u2192\nmodel call, tool, verify\nmetadata only \u00b7 sampled",
+    "fontSize": 12
+   }
+  },
+  {
+   "type": "arrow",
+   "id": "a0",
+   "x": 480,
+   "y": 100,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     -230,
+     50
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "text",
+   "id": "q0",
+   "x": 150,
+   "y": 285,
+   "text": "why this run?",
+   "fontSize": 13,
+   "strokeColor": "#343a40"
+  },
+  {
+   "type": "rectangle",
+   "id": "h1",
+   "x": 380,
+   "y": 150,
+   "width": 200,
+   "height": 36,
+   "backgroundColor": "#b2f2bb",
+   "label": {
+    "text": "metrics",
+    "fontSize": 15
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "b1",
+   "x": 380,
+   "y": 192,
+   "width": 200,
+   "height": 80,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "counters & histograms: runs,\ncost, tokens, turn time\nsmall fixed labels \u00b7 months",
+    "fontSize": 12
+   }
+  },
+  {
+   "type": "arrow",
+   "id": "a1",
+   "x": 480,
+   "y": 100,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     50
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "text",
+   "id": "q1",
+   "x": 380,
+   "y": 285,
+   "text": "how is the system doing?",
+   "fontSize": 13,
+   "strokeColor": "#343a40"
+  },
+  {
+   "type": "rectangle",
+   "id": "h2",
+   "x": 610,
+   "y": 150,
+   "width": 200,
+   "height": 36,
+   "backgroundColor": "#ffd8a8",
+   "label": {
+    "text": "transcripts",
+    "fontSize": 15
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "b2",
+   "x": 610,
+   "y": 192,
+   "width": 200,
+   "height": 80,
+   "backgroundColor": "#ffffff",
+   "label": {
+    "text": "exact requests & responses\nredacted \u00b7 0700 \u00b7 14 days\nlinked by run_id + request_id",
+    "fontSize": 12
+   }
+  },
+  {
+   "type": "arrow",
+   "id": "a2",
+   "x": 480,
+   "y": 100,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     230,
+     50
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "text",
+   "id": "q2",
+   "x": 610,
+   "y": 285,
+   "text": "what did the model see?",
+   "fontSize": 13,
+   "strokeColor": "#343a40"
+  },
+  {
+   "type": "text",
+   "id": "l",
+   "x": 150,
+   "y": 330,
+   "text": "linked by IDs: a metric spike leads to the runs behind it; a span leads to that turn's transcript",
+   "fontSize": 12,
+   "strokeColor": "#757575"
+  }
+ ]
+}

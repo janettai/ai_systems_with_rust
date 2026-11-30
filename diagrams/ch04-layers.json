@@ -1,0 +1,139 @@
+{
+ "title": "Three rows. Syntax (parses as JSON) and shape (required fields, types, enums) are guaranteed by the API's constrained decoding. Meaning (quotes in the input, files exist, fields consistent, answer correct) is guaranteed only by your validator and measured by evals.",
+ "elements": [
+  {
+   "type": "text",
+   "id": "t",
+   "x": 20,
+   "y": 0,
+   "text": "Three layers of \"valid\"",
+   "fontSize": 24
+  },
+  {
+   "type": "rectangle",
+   "id": "a0",
+   "x": 20,
+   "y": 60,
+   "width": 130,
+   "height": 70,
+   "backgroundColor": "#b2f2bb",
+   "label": {
+    "text": "1. syntax",
+    "fontSize": 16
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "b0",
+   "x": 160,
+   "y": 60,
+   "width": 330,
+   "height": 70,
+   "backgroundColor": "#e9ecef",
+   "label": {
+    "text": "parses as JSON",
+    "fontSize": 14
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "c0",
+   "x": 500,
+   "y": 60,
+   "width": 230,
+   "height": 70,
+   "backgroundColor": "#b2f2bb",
+   "label": {
+    "text": "guaranteed by:\nconstrained decoding (API)",
+    "fontSize": 14
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "a1",
+   "x": 20,
+   "y": 150,
+   "width": 130,
+   "height": 70,
+   "backgroundColor": "#b2f2bb",
+   "label": {
+    "text": "2. shape",
+    "fontSize": 16
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "b1",
+   "x": 160,
+   "y": 150,
+   "width": 330,
+   "height": 70,
+   "backgroundColor": "#e9ecef",
+   "label": {
+    "text": "required fields, types, enums,\nno extra fields",
+    "fontSize": 14
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "c1",
+   "x": 500,
+   "y": 150,
+   "width": 230,
+   "height": 70,
+   "backgroundColor": "#b2f2bb",
+   "label": {
+    "text": "guaranteed by:\nconstrained decoding (API)",
+    "fontSize": 14
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "a2",
+   "x": 20,
+   "y": 240,
+   "width": 130,
+   "height": 70,
+   "backgroundColor": "#ffd8a8",
+   "label": {
+    "text": "3. meaning",
+    "fontSize": 16
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "b2",
+   "x": 160,
+   "y": 240,
+   "width": 330,
+   "height": 70,
+   "backgroundColor": "#e9ecef",
+   "label": {
+    "text": "quotes really in the input, files exist,\nfields consistent, answer correct",
+    "fontSize": 14
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "c2",
+   "x": 500,
+   "y": 240,
+   "width": 230,
+   "height": 70,
+   "backgroundColor": "#ffd8a8",
+   "label": {
+    "text": "guaranteed by:\nyour validator + evals",
+    "fontSize": 14
+   }
+  },
+  {
+   "type": "text",
+   "id": "n",
+   "x": 20,
+   "y": 340,
+   "text": "A response can pass layers 1 and 2 perfectly and still be wrong at layer 3.",
+   "fontSize": 15,
+   "strokeColor": "#343a40"
+  }
+ ]
+}

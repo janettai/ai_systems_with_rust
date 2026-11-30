@@ -1,0 +1,178 @@
+{
+ "title": "The JSON request with a system prompt and one user message is rendered into a single token sequence: a system marker, the system text, a user marker, the file and question, then an assistant marker where the model starts generating.",
+ "elements": [
+  {
+   "type": "text",
+   "id": "t",
+   "x": 20,
+   "y": 0,
+   "text": "What the model receives: one token sequence",
+   "fontSize": 24
+  },
+  {
+   "type": "text",
+   "id": "jh",
+   "x": 20,
+   "y": 50,
+   "text": "your request (JSON)",
+   "fontSize": 16
+  },
+  {
+   "type": "rectangle",
+   "id": "j",
+   "x": 20,
+   "y": 80,
+   "width": 360,
+   "height": 150,
+   "backgroundColor": "#e9ecef"
+  },
+  {
+   "type": "text",
+   "id": "jt",
+   "x": 32,
+   "y": 92,
+   "text": "{\n  \"system\": \"You answer\u2026\",\n  \"messages\": [\n    {\"role\": \"user\",\n     \"content\": \"<file>\u2026</file>\\n\\nWhat\u2026\"}\n  ]\n}",
+   "fontSize": 13,
+   "mono": true
+  },
+  {
+   "type": "arrow",
+   "id": "a",
+   "x": 380,
+   "y": 155,
+   "width": 0,
+   "height": 0,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     60,
+     0
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "label": {
+    "text": "rendered",
+    "fontSize": 13
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "s0",
+   "x": 450,
+   "y": 135,
+   "width": 70,
+   "height": 40,
+   "backgroundColor": "#e9ecef",
+   "label": {
+    "text": "[system]",
+    "fontSize": 12,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "s1",
+   "x": 522,
+   "y": 135,
+   "width": 110,
+   "height": 40,
+   "backgroundColor": "#ffec99",
+   "label": {
+    "text": "You answer\u2026",
+    "fontSize": 12,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "s2",
+   "x": 634,
+   "y": 135,
+   "width": 58,
+   "height": 40,
+   "backgroundColor": "#e9ecef",
+   "label": {
+    "text": "[user]",
+    "fontSize": 12,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "s3",
+   "x": 694,
+   "y": 135,
+   "width": 230,
+   "height": 40,
+   "backgroundColor": "#a5d8ff",
+   "label": {
+    "text": "<file path=\u2026>  1 use\u2026  2 \u2026",
+    "fontSize": 12,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "s4",
+   "x": 926,
+   "y": 135,
+   "width": 90,
+   "height": 40,
+   "backgroundColor": "#a5d8ff",
+   "label": {
+    "text": "What does\u2026",
+    "fontSize": 12,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "s5",
+   "x": 1018,
+   "y": 135,
+   "width": 90,
+   "height": 40,
+   "backgroundColor": "#e9ecef",
+   "label": {
+    "text": "[assistant]",
+    "fontSize": 12,
+    "mono": true
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "s6",
+   "x": 1110,
+   "y": 135,
+   "width": 30,
+   "height": 40,
+   "backgroundColor": "#b2f2bb",
+   "label": {
+    "text": "\u258c",
+    "fontSize": 12,
+    "mono": true
+   }
+  },
+  {
+   "type": "text",
+   "id": "n1",
+   "x": 450,
+   "y": 190,
+   "text": "role markers are special tokens; the model continues from the start of the assistant turn",
+   "fontSize": 14,
+   "strokeColor": "#757575"
+  },
+  {
+   "type": "text",
+   "id": "n2",
+   "x": 450,
+   "y": 215,
+   "text": "system prompt, file contents and question are all just tokens: no file system, no date, no history",
+   "fontSize": 14,
+   "strokeColor": "#757575"
+  }
+ ]
+}
